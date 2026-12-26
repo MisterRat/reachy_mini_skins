@@ -1,0 +1,32 @@
+# 👗 Reachy Mini Skins
+
+<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket and a pirate coat" width="600">
+
+Printable outfits for [Reachy Mini](https://github.com/pollen-robotics/reachy_mini), and the files to design your own. Each one is two halves that close around the body with magnets, so nothing is glued to the robot.
+
+These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins](https://github.com/pollen-robotics/reachy-mini-skins).
+
+| | Skin | Colors | Filament |
+|---|---|---|---|
+| <img src="maid_outfit/reachy-mini-skin-maid.png" width="140"> | **[Maid outfit](maid_outfit)** | black, white | about 301 g |
+| <img src="biker_jacket/reachy-mini-skin-biker.png" width="140"> | **[Biker jacket and cap](biker_jacket)** | black, silver | about 299 g |
+| <img src="pirate_coat/reachy-mini-skin-pirate.png" width="140"> | **[Pirate coat](pirate_coat)** | navy, gold, brown, cream | about 319 g |
+| | **[Base files](base_files)** | | to design your own |
+
+Every skin folder has print plates (3MF), single parts (STL), CAD files to change the design (STEP), small test pieces, and step-by-step instructions. The largest parts are 212 mm wide, so you need a print bed of at least 220 mm x 220 mm.
+
+## ⚠️ Before you print
+
+- **None of these has been test printed yet.** The pictures are computer renderings. Print the test pieces of a skin first, and have someone who knows 3D printing look the design over before you use it.
+- **They use strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. Follow the steps that seal them in, and check them before each use.
+- **They are display items, not toys.** Small parts can choke a young child.
+- **Lift Reachy from underneath**, by the foot and lower body, never by an outfit.
+- **Watch the first long run.** If the body gets hot, switch Reachy off and take the outfit off.
+
+Found a problem, or printed one? Open an [issue](../../issues). Please don't use Pollen's support for these skins.
+
+## ⚖️ License
+
+This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). In short: credit the makers, don't use it commercially, and share changed versions under the same license.
+
+The base files, and the shape that the outfits are fitted to, come from the hardware design of Reachy Mini by [Pollen Robotics](https://github.com/pollen-robotics/reachy_mini), which is under Creative Commons BY-SA-NC. They were scaled, joined and turned into skins here. Pollen Robotics did not make or check these skins.
