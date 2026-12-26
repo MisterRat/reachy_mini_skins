@@ -21,7 +21,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 308 g of PLA (278 g purple, 20 g white, 11 g gold), no supports. PETG works too.
+- About 305 g of PLA (274 g purple, 20 g white, 11 g gold), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers; marker
