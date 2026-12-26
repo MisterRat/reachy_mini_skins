@@ -21,7 +21,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 310 g of PLA (279 g purple, 20 g white, 11 g gold), no supports. PETG works too.
+- About 308 g of PLA (278 g purple, 20 g white, 11 g gold), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers; marker
@@ -70,7 +70,7 @@ Nothing needs supports.
 
     Do this before you seal any real part.  
     Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
-    For the other block, coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
+    For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
     Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug must not move or crack.  
     If it does, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
 
@@ -106,7 +106,7 @@ Nothing needs supports.
 
     Do this before the gold bands go on, since they cover the sleeve slots.  
     Slide a magnet into each slot: two from under the hem and two from the sides of the sleeves. In this half, either way round is right.  
-    Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants.
 
@@ -120,7 +120,7 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.  
     Then lock spare magnets away.
@@ -164,7 +164,8 @@ Nothing needs supports.
 
     The skirt and its train turn with the body, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
     Keep Reachy well back from the table's edge, and don't lean or press on the skirt: dressed, it could tip over.  
-    Switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up.  
+    Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
+    Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up.  
     Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front neckline.  
     Move the antennas too. They clear the collar and gown until they hang far down behind, where they can touch the collar, the back or the train, sooner if the head is tipped back. Avoid that in your own programs.  
     If anything rubs or catches, switch it off and take the gown off.  
