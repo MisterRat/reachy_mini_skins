@@ -84,13 +84,13 @@ The two dress halves print in one piece with black and white together. For two c
     Print the files in `test_pieces`: one front sleeve, one back sleeve and two plugs.  
     Without glue, slide a magnet into the slot inside each cuff, and hold the flat sides together, cuffs matching. If they push apart, turn one magnet over.  
     Try a plug, narrow end first, but only halfway: once it clicks in, it's meant to stay.  
-    If anything jams, make the magnet slots (10.6 mm wide) a little wider in the STEP files before you print the rest.
+    If anything jams, make the magnet slots (10.6 mm wide) a little wider in the STEP files before you print the rest. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
 
 4. **Glue and drop the test sleeve**
 
     Seal the magnet into the front test sleeve. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     Let the glue cure for a day. Then drop the sleeve five times from about 1.4 m onto a hard floor, and tug at the plug.  
-    If the plug moves or anything cracks, don't seal the real parts. Pick up any loose magnet at once.  
+    If the plug moves or anything cracks, don't seal the real parts. If you then change a size, reprint the test sleeves and plugs, and repeat both tests. Pick up any loose magnet at once.  
     Don't use the dropped sleeve on the dress.
 
 ### Steps to make it

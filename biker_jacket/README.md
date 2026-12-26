@@ -67,12 +67,12 @@ Only the cap needs supports.
     Without glue, slide a magnet into each block and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
     Push the strap's two pins into the front block. Once the silver parts are printed, try a snap in its square hole and an eyelet in its slit. All of it should fit with a light push.  
-    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both jacket halves and the cap.
+    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both jacket halves and the cap. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change the size of the plug's hooks in its STEP file.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
     For the other block, coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
     Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug must not move or crack.  
     If it does, don't seal the jacket. Either way, keep the test blocks locked away: they hold strong magnets.
