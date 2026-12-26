@@ -34,7 +34,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
   - `plate_5.3mf`: Shirt front and map (cream)
   - `plate_6.3mf`: Braids, buttons, buckle, epaulettes, spyglass and coins (gold)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.3 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something.
 - `test_pieces`: print and try these first
 
 In the file names, left and right are as you see them when you look at Reachy's face.

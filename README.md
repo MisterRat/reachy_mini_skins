@@ -1,6 +1,6 @@
 # 👗 Reachy Mini Skins
 
-<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket and a pirate coat" width="600">
+<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket, a pirate coat, a fairy ballerina outfit and a queen's gown" width="800">
 
 Printable outfits for [Reachy Mini](https://github.com/pollen-robotics/reachy_mini), and the files to design your own. Each one is two halves that close around the body with magnets, so nothing is glued to the robot.
 
@@ -11,6 +11,8 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="maid_outfit/reachy-mini-skin-maid.png" width="140"> | **[Maid outfit](maid_outfit)** | black, white | about 301 g |
 | <img src="biker_jacket/reachy-mini-skin-biker.png" width="140"> | **[Biker jacket and cap](biker_jacket)** | black, silver | about 299 g |
 | <img src="pirate_coat/reachy-mini-skin-pirate.png" width="140"> | **[Pirate coat](pirate_coat)** | navy, gold, brown, cream | about 319 g |
+| <img src="fairy_ballerina/reachy-mini-skin-fairy.png" width="140"> | **[Fairy ballerina](fairy_ballerina)** | pale pink, white, silver | about 441 g |
+| <img src="queen_outfit/reachy-mini-skin-queen.png" width="140"> | **[Queen outfit](queen_outfit)** | purple, white, gold | about 310 g |
 | | **[Base files](base_files)** | | to design your own |
 
 Every skin folder has print plates (3MF), single parts (STL), CAD files to change the design (STEP), small test pieces, and step-by-step instructions. The largest parts are 212 mm wide, so you need a print bed of at least 220 mm x 220 mm.
