@@ -1,6 +1,6 @@
 # 👗 Reachy Mini Skins
 
-<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket, a pirate coat, a fairy ballerina outfit, a queen's gown, a king's robe, a dinosaur kigurumi, a wizard outfit, a chef outfit and a bumblebee kigurumi" width="800">
+<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket, a pirate coat, a fairy ballerina outfit, a queen's gown, a king's robe, a dinosaur kigurumi, a wizard outfit, a chef outfit, a bumblebee kigurumi and a mad scientist outfit" width="800">
 
 Printable outfits for [Reachy Mini](https://github.com/pollen-robotics/reachy_mini), and the files to design your own. Each one is two halves that close around the body with magnets, so nothing is glued to the robot.
 
@@ -18,6 +18,7 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="wizard_outfit/reachy-mini-skin-wizard.png" width="140"> | **[Wizard outfit](wizard_outfit)** | midnight blue, gold, white, brown, green | about 345 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/wizard_outfit.zip) |
 | <img src="chef_outfit/reachy-mini-skin-chef.png" width="140"> | **[Chef outfit](chef_outfit)** | cream, red, dark gray, brown, yellow | about 346 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/chef_outfit.zip) |
 | <img src="bumblebee_kigurumi/reachy-mini-skin-bumblebee.png" width="140"> | **[Bumblebee kigurumi](bumblebee_kigurumi)** | yellow, black, cream | about 435 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/bumblebee_kigurumi.zip) |
+| <img src="mad_scientist_outfit/reachy-mini-skin-mad-scientist.png" width="140"> | **[Mad scientist outfit](mad_scientist_outfit)** | white, orange, green, charcoal, purple, pale blue | about 399 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/mad_scientist_outfit.zip) |
 | | **[Base files](base_files)** | | to design your own | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/base_files.zip) |
 
 **To download one skin, click its ZIP link above.** It is always the newest version. All of them are also on the [Downloads page](https://github.com/MisterRat/reachy_mini_skins/releases/tag/downloads).
