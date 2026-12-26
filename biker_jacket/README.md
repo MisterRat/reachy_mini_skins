@@ -73,7 +73,7 @@ Only the cap needs supports.
 
     Do this before you seal any real part.  
     Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
-    For the other block, coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
+    For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
     Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug must not move or crack.  
     If it does, don't seal the jacket. Either way, keep the test blocks locked away: they hold strong magnets.
 
@@ -104,7 +104,7 @@ Only the cap needs supports.
 
     Do this before the shoulder straps go on, since they cover two of the slots.  
     Slide a magnet into each slot, two from the cuffs and two from the shoulders. In this half, either way round is right.  
-    Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
+    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants.
 
@@ -118,7 +118,7 @@ Only the cap needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
+    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.
 
@@ -167,7 +167,7 @@ Only the cap needs supports.
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the cap, with no glue.  
     Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
+    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it.  
     For a cap that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
@@ -185,7 +185,8 @@ Only the cap needs supports.
 
 15. **Check that Reachy moves freely**
 
-    Switch Reachy on, and stay beside it.  
+    Check that you can reach Reachy's power switch with the jacket on. If you can't, don't run it dressed.  
+    Then switch Reachy on, and stay beside it.  
     Turn the body, then tilt and lower the head slowly. Move the antennas too, and see that they pass behind the cap.  
     If anything rubs or catches, switch it off, take the jacket off and sand that spot.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the jacket off.  

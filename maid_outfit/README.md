@@ -19,7 +19,7 @@ The dress is two halves that go around the body and close with magnets, so nothi
 
 ### What you need
 
-- About 301 g of PLA (181 g black, 121 g white), plus supports. PETG works too.
+- About 299 g of PLA (180 g black, 120 g white), plus supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 1 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the headpiece needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -88,7 +88,7 @@ The two dress halves print in one piece with black and white together. For two c
 
 4. **Glue and drop the test sleeve**
 
-    Seal the magnet into the front test sleeve. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Seal the magnet into the front test sleeve. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     Let the glue cure for a day. Then drop the sleeve five times from about 1.4 m onto a hard floor, and tug at the plug.  
     If the plug moves or anything cracks, don't seal the real parts. If you then change a size, reprint the test sleeves and plugs, and repeat both tests. Pick up any loose magnet at once.  
     Don't use the dropped sleeve on the dress.
@@ -107,7 +107,7 @@ The two dress halves print in one piece with black and white together. For two c
 
     Do this before any sleeve goes on the dress.  
     The slot is inside the cuff. Slide a magnet into each front sleeve. In these, either way round is right.  
-    Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     Let it dry. Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants.
 
 3. **Test, then seal the back sleeves**
@@ -115,7 +115,7 @@ The two dress halves print in one piece with black and white together. For two c
     Slide a magnet into each back sleeve, with no plug and no glue.  
     Hold its flat side against the matching front sleeve, cuffs together.  
     If it pulls, it's right. If it pushes away, tip the magnet out, turn it over and test again.  
-    Only then seal it. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Only then seal it. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     After that, the magnet can't be turned.
 
 4. **Glue the shirt front into the neckline**
@@ -161,7 +161,7 @@ The two dress halves print in one piece with black and white together. For two c
 
     The slots open at the bottom of the hem, beside the side edges.  
     Slide a magnet into each. Either way round is right here too.  
-    Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     Let them dry.
 
 12. **Test the back hem's magnets**
@@ -175,7 +175,7 @@ The two dress halves print in one piece with black and white together. For two c
 13. **Seal the back hem's magnets**
 
     Do this only once both sides pull, since a plug is meant not to come out again.  
-    Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     Wipe off any glue that squeezes out, and keep the halves apart until it's dry.
 
 14. **Glue the bows to the headpiece**
@@ -187,7 +187,7 @@ The two dress halves print in one piece with black and white together. For two c
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back edge, with no plug and no glue.  
     Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
+    Once both sides pull, seal them. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level.  
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
@@ -205,7 +205,8 @@ The two dress halves print in one piece with black and white together. For two c
 
 18. **Check that Reachy moves freely**
 
-    Switch Reachy on, and stay beside it.  
+    Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
+    Then switch Reachy on, and stay beside it.  
     Turn the body, then tilt and lower the head slowly.  
     If anything rubs or catches, switch it off, take that piece off and sand it.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off.  

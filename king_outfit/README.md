@@ -1,0 +1,224 @@
+## 🤴 King outfit
+
+<img src="reachy-mini-skin-king.png" alt="Reachy Mini in a crimson royal robe with ermine trim" width="250" align="left">
+
+A crimson royal robe with white ermine trim and black tails, a gold tunic, a belt, and a medallion on a gold chain.
+
+The robe is two halves that go around the body and close with magnets, so nothing is glued to the robot. It has no crown of its own. It is meant to go with the crown from Pollen's Accessory Pack, which is not included here. How well the two fit together has not been checked. It matches the [queen outfit](../queen_outfit).
+
+<br clear="left">
+
+> [!WARNING]
+> **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
+>
+> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
+>
+> **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
+>
+> **Give it room.** The robe turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+
+<img src="reachy-mini-skin-king-back.png" alt="Reachy Mini in a crimson royal robe with ermine trim, from the back" width="250">
+
+### What you need
+
+- About 340 g of PLA (239 g crimson, 59 g white, 27 g black, 17 g gold), no supports. PETG works too.
+- 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
+- Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
+- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the gems; marker
+
+### Files
+
+- `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
+  - `plate_1.3mf`: Robe front and back (crimson). They fit on one plate, but you can also print them one at a time
+  - `plate_2.3mf`: Magnet plugs and gems (crimson)
+  - `plate_3.3mf`: Ermine hems and borders (white)
+  - `plate_4.3mf`: Ermine cape, shoulder pieces and cuffs (white)
+  - `plate_5.3mf`: Black tails for the hems and the back of the cape, and the belt (black)
+  - `plate_6.3mf`: Black tails for the front of the cape and the borders (black)
+  - `plate_7.3mf`: Tunic, buckle, medallion, back emblem and chains (gold)
+- `stl`: every part on its own, the right way up for printing
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The right chain is the exception: it is made of many small flat faces.
+- `test_pieces`: print and try these first
+
+In the file names, left and right are as you see them when you look at Reachy's face.
+
+| Part | Print | Color | Settings |
+|---|---|---|---|
+| `robe_front.stl` | 1 | crimson | 3 walls, 15% infill, 0.2 mm layers |
+| `robe_back.stl` | 1 | crimson | 3 walls, 15% infill, 0.2 mm layers |
+| `magnet_plug_x8.stl` | 8 | crimson | 3 walls, 100% infill, 0.2 mm layers |
+| `gem_x3.stl` | 3 | crimson | 3 walls, 100% infill, 0.16 mm layers |
+| `ermine_cape_front.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_cape_back.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_border_right.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_border_left.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_hem_front_right.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_hem_front_left.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `ermine_hem_back.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `shoulder_right.stl` | 1 | white | 3 walls, 100% infill, 0.12 mm layers |
+| `shoulder_left.stl` | 1 | white | 3 walls, 100% infill, 0.12 mm layers |
+| `cuff_half_a_x2.stl` | 2 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `cuff_half_b_x2.stl` | 2 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_cape_front.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_cape_back.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_border_right.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_border_left.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_hem_front_right.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_hem_front_left.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `black_tails_hem_back.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `belt.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
+| `tunic.stl` | 1 | gold | 3 walls, 40% infill, 0.16 mm layers |
+| `belt_buckle.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+| `medallion.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+| `back_emblem.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+| `chain_right.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+| `chain_left.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+
+Nothing needs supports.
+
+### Before you start
+
+1. **Print the test pieces first**
+
+    Print the files in `test_pieces`: the front, the back, the trim, and three plugs. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
+    Without glue, slide a magnet into the front and back test blocks and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
+    Don't push a plug in yet: once it clicks, it isn't meant to come out.  
+    Push the flat and round pegs of the test trim into the two holes in the outside of the front test block. It should sit flush. Turned round, it won't go on. A gem fits the square hole.  
+    If the pegs are too tight, don't force them: lightly sand the pegs. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both robe halves. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+
+2. **Seal the test blocks, and drop them**
+
+    Do this before you seal any real part.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
+    For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
+    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug must not move or crack.  
+    If it does, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
+
+3. **Set up the plates, one color each**
+
+    No plate needs two colors.  
+    In your slicer's preview, check the skin over every magnet slot in the robe halves: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
+    Crimson: the two robe halves fit on one plate, or give each its own. The eight magnet plugs and three gems go on another.  
+    White: seven ermine pieces, four cuff halves and two shoulder pieces.  
+    Black: the seven strips that show through as the ermine's tails, and the belt.  
+    White and black take two plates each.  
+    Gold: tunic, buckle, medallion, back emblem and two chains.  
+    The robe halves are about 205 mm wide, and the back hem about as wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+
+4. **Put the right side on the bed**
+
+    No part needs supports, so turn them off.  
+    Robe halves: hem down.  
+    Ermine cape, hem and cuffs, and the black strips for them: standing on the long lower edge, like an arch or a fence.  
+    Ermine borders with their black strips, and the tunic: standing on one long side edge. Chains: on a long edge too. Belt: lower edge down.  
+    Medallion, back emblem, buckle, gems and shoulder pieces: outside face down, pegs up.  
+    Magnet plugs: either flat side down, with the two thin slits clear.  
+    Give everything but the robe halves and the back hem a 5 mm brim, since most of it is tall and thin. Print those plates slowly, and let the parts cool before you lift them off.
+
+### Steps to make it
+
+1. **Clean up the printed parts**
+
+    Pull off the brims, and clear the pegs, the holes and the tail-shaped windows.  
+    Try every piece dry before you glue it. Nearly every glued piece has one flat and one round peg. The shoulder pieces have three unlike pegs, and the gems a square one. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
+    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one in the top of each shoulder, on both halves. Clear the small notch on each side of every slot too, since the plugs hook into them.
+
+2. **Seal the front half's four magnets**
+
+    Do this before the shoulder pieces go on, since they cover two of the slots.  
+    Slide a magnet into each slot, two from the hem and two from the shoulders. In this half, either way round is right.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
+    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants.
+
+3. **Test the back half's magnets**
+
+    Nothing is glued in this step, and no plug goes in yet.  
+    Slide a magnet into one slot of the back half, and bring the halves together at that spot.  
+    If it pulls, it's right. If it pushes away, tip the magnet out, turn it over and test again.  
+    Do all four this way. A magnet can't turn over once it's in its slot.
+
+4. **Seal the back half's magnets**
+
+    Do this only once all four pull, since you can't turn them afterwards.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
+    Let everything dry fully.  
+    Then lock spare magnets away.
+
+5. **Glue the ermine on the back half**
+
+    Each ermine piece has a black strip that lies in the hollow in its back and shows through as the little tails. The ermine's own pegs go through the strip's two holes, so each strip fits only its own piece.  
+    Put a few small dots of glue on the hollow's rim, well away from the windows, and lay the strip in, smooth side to the windows.  
+    Then put a thin line of glue around the back edge and on the pegs, and press the piece straight onto the robe.  
+    Keep glue off the ends, where the halves meet.
+
+6. **Glue the ermine on the front half**
+
+    Do the same with the front cape, the two long borders and the two front hems.  
+    The pegs sit at a different spacing on every piece, so each fits only its own place.  
+    Press each one straight back, toward the flat face of the half. The gold tunic's place stays empty for now.
+
+7. **Glue in the tunic, belt and buckle**
+
+    The tunic goes between the two borders, with its wide plain band behind the belt.  
+    Then the belt goes on, with its pegs through the tunic and into the robe, and the buckle on the belt.  
+    Each has one flat and one round peg, so it fits only the right way up.
+
+8. **Glue on the chain and medallion**
+
+    The two gold chains lie in shallow channels in the front ermine, in a V. Their pegs go right through the ermine into the robe.  
+    The medallion goes at the point of the V. Its pegs go through the tunic.  
+    The two chains (`chain_right` and `chain_left`) have different peg spacing, so they can't be swapped.
+
+9. **Glue on the emblem and three gems**
+
+    The gold emblem goes in the middle of the back, pointed leaf up. Its thin arms can snap, so press on its middle.  
+    The three crimson gems are the same. Put a tiny dab of glue on each square peg, and push one into the emblem, one into the medallion and one into the buckle.
+
+10. **Glue on the four cuff halves**
+
+    Two pairs, `cuff_half_a` and `cuff_half_b`, one the mirror of the other. Each sleeve takes one of each: one on the front half and one on the back.  
+    The flat and round pegs sit at different heights, so a cuff from the wrong pair won't go on. If one won't, try the other pair.  
+    Press each straight on, away from the flat face, and keep glue off the ends, where the halves meet.
+
+11. **Glue the shoulder pieces to the front**
+
+    Do this after the magnets are sealed, and with the back half put away.  
+    Each has three unlike pegs, and fits only its own shoulder.  
+    Put glue on the pegs and on the front half's shoulder only. The piece reaches out over the back half's shoulder, with a clear gap of about 1.5 mm, so nothing there is glued.  
+    Then look inside both halves. The peg holes go right through, so wipe off or sand down any glue that came out there.  
+    Let all the glue dry fully before the halves go near each other.
+
+12. **Dress Reachy, front half first**
+
+    Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
+    Hold the front half against the body by the sleeves, clear of the dark foot.  
+    Then bring in the back half, sliding under the shoulder pieces, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
+    Never lift Reachy by the robe, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
+
+13. **Add a crown, if you have one**
+
+    The outfit has no crown of its own. The one in Pollen's Accessory Pack goes on the head's magnets, as its own guide shows, and nothing on this robe reaches up to the head.  
+    This design doesn't include that crown, so its size hasn't been checked. Move the head and antennas by hand through their range with Reachy off, and take the crown off if it touches the robe or an antenna.
+
+14. **Check that Reachy moves freely**
+
+    The robe turns with the body, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
+    Keep Reachy well back from the table's edge, and don't lean or press on the robe: dressed, it could tip over.  
+    Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
+    Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up.  
+    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front collar.  
+    Move the antennas too. They clear the robe until they hang far down, where they can touch the back, the shoulders or the cuffs, sooner if the head is tipped back. Avoid that in your own programs.  
+    If anything rubs or catches, switch it off and take the robe off.  
+    On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off.  
+    To undress it, pull the halves apart at the sleeves.
+
+15. **Check the magnets before each use**
+
+    Press and tug the plastic around all eight magnets, and the four plugs you can see at the hem. The other four are under the shoulder pieces, so tug those too. Nothing should stick out or move.  
+    If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
+    Lift Reachy from underneath, by the foot and lower body, never by the outfit.  
+    This is a display item, not a toy for young children: the gems, gold trim and other small parts are choking hazards, and thin pieces can snap into sharp ones.  
+    If a child or pet may have swallowed a magnet, get emergency medical help at once. Don't wait for symptoms.
