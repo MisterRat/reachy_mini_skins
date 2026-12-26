@@ -1,0 +1,44 @@
+name: Download ZIPs
+
+# Rebuilds the ZIP of every folder whenever main changes.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: downloads
+
+jobs:
+  zips:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: downloads
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Make the ZIPs
+        run: .github/scripts/build_zips.sh "$RUNNER_TEMP/out"
+
+      - name: Publish them
+        working-directory: ${{ runner.temp }}/out
+        env:
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            # Keep the tag on the newest version too.
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/$TAG" -f sha="$GITHUB_SHA" -F force=true >/dev/null
+            gh release edit "$TAG" --title "Downloads" --notes-file notes.md
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "Downloads" --notes-file notes.md
+          fi
+          gh release upload "$TAG" zips/*.zip --clobber
+          # Remove ZIPs of folders that no longer exist.
+          gh release view "$TAG" --json assets --jq '.assets[].name' | while read -r f; do
+            [ -e "zips/$f" ] || gh release delete-asset "$TAG" "$f" --yes
+          done
