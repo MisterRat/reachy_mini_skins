@@ -21,7 +21,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 381 g of PLA (345 g green, 8 g dark green, 28 g cream), no supports. PETG works too.
+- About 370 g of PLA (334 g green, 8 g dark green, 28 g cream), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -32,7 +32,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
   - `plate_1.3mf`: Suit front (green)
   - `plate_2.3mf`: Suit back (green)
-  - `plate_3.3mf`: Dino hat, tail, shoulder patches and magnet plugs (green)
+  - `plate_3.3mf`: Dino hat, tail and magnet plugs (green)
   - `plate_4.3mf`: Belly, teeth, eyes and claws (cream)
   - `plate_5.3mf`: Spikes, pupils and buttons (dark green)
 - `stl`: every part on its own, the right way up for printing
@@ -47,8 +47,6 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `suit_back.stl` | 1 | green | 3 walls, 15% infill, 0.2 mm layers |
 | `dino_hat.stl` | 1 | green | 2 walls, 8% infill, 0.2 mm layers |
 | `tail.stl` | 1 | green | 2 walls, 10% infill, 0.2 mm layers |
-| `shoulder_patch_right.stl` | 1 | green | 3 walls, 100% infill, 0.12 mm layers |
-| `shoulder_patch_left.stl` | 1 | green | 3 walls, 100% infill, 0.12 mm layers |
 | `magnet_plug_x10.stl` | 10 | green | 3 walls, 100% infill, 0.2 mm layers |
 | `back_spikes.stl` | 1 | dark green | 3 walls, 30% infill, 0.2 mm layers |
 | `tail_spikes.stl` | 1 | dark green | 3 walls, 30% infill, 0.2 mm layers |
@@ -87,7 +85,7 @@ Nothing needs supports.
 
     No plate needs two colors.  
     In your slicer's preview, check the skin over every magnet slot in the suit halves and the dino hat: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
-    Green: the suit front and the suit back on a plate each. The dino hat, tail, shoulder patches and ten magnet plugs share another.  
+    Green: the suit front and the suit back on a plate each. The dino hat, tail and ten magnet plugs share another.  
     Dark green: three spike strips, two pupils and four buttons.  
     Cream: belly, teeth, two eyes and ten claws.  
     The suit halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
@@ -99,7 +97,7 @@ Nothing needs supports.
     Dino hat: standing on its flat back, snout up. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots. Belly: standing on its lower edge.  
     Tail: flat base down. Spike strips: on their side.  
     Teeth: flat back edge down, points up. Claws: flat base down, points up.  
-    Buttons, pupils and shoulder patches: outside face down. Eyes: flat back down.  
+    Buttons and pupils: outside face down. Eyes: flat back down.  
     Magnet plugs: either flat side down, with the two thin slits clear.  
     Give the belly, spikes and all small parts a 5 mm brim, and let them cool before you lift them off.
 
@@ -109,12 +107,11 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and grooves.  
     Try every piece dry before you glue it. The belly, tail and spikes each fit only their own place, one way round. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one in the top of each shoulder, on both suit halves, and two in the back of the dino hat. Clear the small notch on each side of every slot too, since the plugs hook into them.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one inside each shoulder, on both suit halves, and two in the back of the dino hat. The shoulder ones open on the inside of the suit, next to the flat face. They print lying across, so scrape off any strings that hang from their roofs. Clear the small notch on each side of every slot too, since the plugs hook into them.
 
 2. **Seal the front half's four magnets**
 
-    Do this before the shoulder patches go on, since they cover two of the slots.  
-    Slide a magnet into each slot, two from the hem and two from the shoulders. In this half, either way round is right.  
+    Slide a magnet into each slot: two up from the hem, and two from inside the suit, outward into the shoulders. In this half, either way round is right.  
     Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and hat.
@@ -150,17 +147,11 @@ Nothing needs supports.
     First glue the short spike strip into the slot along the top of the tail.  
     Then glue the tail to the flat pad low on the back half. It has one flat and one round socket, so it goes on only with its tip curving up. Hold it until the glue grabs.  
     The long spike strip goes in the slot up the middle of the back.  
-    Keep glue off the flat faces where the halves meet.
-
-8. **Glue the shoulder patches to the front**
-
-    Do this after the magnets are sealed, and with the back half put away.  
-    Each has three unlike pegs, and fits only its own shoulder.  
-    Put glue on the pegs and on the front half's shoulder only. The patch reaches out over the back half's shoulder, with a clear gap of about 1.5 mm, so nothing there is glued.  
-    Then look inside both halves. The peg holes go right through, so wipe off or sand down any glue that came out there.  
+    Keep glue off the flat faces where the halves meet.  
+    Then look inside both halves, and wipe off or sand down any glue that came through a hole.  
     Let all the glue dry fully before the halves go near each other.
 
-9. **Glue the face on the dino hat**
+8. **Glue the face on the dino hat**
 
     The teeth are one strip. They go up into the groove under the snout, points down.  
     The spike strip goes in the slot along the top.  
@@ -168,7 +159,7 @@ Nothing needs supports.
     Then glue a pupil in the seat of each eye.  
     Use small dabs of glue, and let it dry before you turn the hat over.
 
-10. **Seal the hat's magnets**
+9. **Seal the hat's magnets**
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the dino hat, with no glue.  
     Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
@@ -176,21 +167,21 @@ Nothing needs supports.
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
-11. **Dress Reachy, front half first**
+10. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
     Hold the front half against the body by the sleeves, clear of the dark foot.  
-    Then bring in the back half, sliding under the shoulder patches, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
+    Then bring in the back half, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
     Never lift Reachy by the suit, tail or hat, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
-12. **Set the dino hat on**
+11. **Set the dino hat on**
 
     Lower it onto the middle of the head, snout to the front and antennas behind it, until the magnets catch. It should sit level.  
     Keep the four small microphone holes in front of it clear. Two are out in the open, and the middle two are under the snout with a gap of about 11 mm.  
     To take it off, hold the head still with one hand and lift the hat with the other.  
     The magnets only hold it in place: don't carry or turn Reachy by the hat.
 
-13. **Check that Reachy moves freely**
+12. **Check that Reachy moves freely**
 
     The suit and its tail turn with the body, so clear cups, cables and anything else from the table within about 20 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
     Keep Reachy well back from the table's edge, and don't lean or press on the tail or the toes: dressed, it could tip over.  
@@ -201,12 +192,13 @@ Nothing needs supports.
     With the head lowered and turned about 40 degrees, it comes close to the front collar.  
     The antennas should clear the hat all the way round. When they hang far down they can touch the back or its spikes, sooner if the head is tipped back. Avoid that in your own programs.  
     If anything rubs or catches, or the hat slips, switch it off and take that piece off.  
-    On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off.  
+    On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too, and keep the outfit out of hot cars and strong sun, which can soften it.  
     To undress it, lift the hat off, then pull the halves apart at the sleeves.
 
-14. **Check the magnets before each use**
+13. **Check the magnets before each use**
 
-    Press and tug the plastic around all ten magnets, and the plugs you can see: four at the hem and two in the back of the hat. The other four are under the shoulder patches, so tug those too. Nothing should stick out or move.  
+    Press and tug the plastic around all ten magnets, and the plugs you can see: four at the hem and two in the back of the hat. The other four are inside the shoulders, facing Reachy's body, so take the suit off now and then and check those too. Nothing should stick out or move.  
+    Check all ten the same way after any fall, including the four inside.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  
     This is a display item, not a toy for young children: the claws, buttons, eyes and other small parts are choking hazards, and thin pieces can snap into sharp ones.  

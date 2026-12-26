@@ -14,7 +14,7 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="fairy_ballerina/reachy-mini-skin-fairy.png" width="140"> | **[Fairy ballerina](fairy_ballerina)** | pale pink, white, silver | about 438 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/fairy_ballerina.zip) |
 | <img src="queen_outfit/reachy-mini-skin-queen.png" width="140"> | **[Queen outfit](queen_outfit)** | purple, white, gold | about 305 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/queen_outfit.zip) |
 | <img src="king_outfit/reachy-mini-skin-king.png" width="140"> | **[King outfit](king_outfit)** | crimson, white, black, gold | about 340 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/king_outfit.zip) |
-| <img src="dinosaur_kigurumi/reachy-mini-skin-dinosaur.png" width="140"> | **[Dinosaur kigurumi](dinosaur_kigurumi)** | green, dark green, cream | about 381 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/dinosaur_kigurumi.zip) |
+| <img src="dinosaur_kigurumi/reachy-mini-skin-dinosaur.png" width="140"> | **[Dinosaur kigurumi](dinosaur_kigurumi)** | green, dark green, cream | about 370 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/dinosaur_kigurumi.zip) |
 | | **[Base files](base_files)** | | to design your own | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/base_files.zip) |
 
 **To download one skin, click its ZIP link above.** It is always the newest version. All of them are also on the [Downloads page](https://github.com/MisterRat/reachy_mini_skins/releases/tag/downloads).
@@ -28,7 +28,8 @@ Every skin folder has print plates (3MF), single parts (STL), CAD files to chang
 - **They use strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. Follow the steps that seal them in, and check them before each use.
 - **They are display items, not toys.** Small parts can choke a young child.
 - **Lift Reachy from underneath**, by the foot and lower body, never by an outfit.
-- **Watch the first long run.** If the body gets hot, switch Reachy off and take the outfit off.
+- **Watch the first long run.** If the body gets hot, switch Reachy off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. Keep outfits out of hot cars and strong sun, which can soften them.
+- **After any fall**, check every magnet before you use the outfit again, including any that sit inside it.
 
 Found a problem, or printed one? Open an [issue](../../issues). Please don't use Pollen's support for these skins.
 
