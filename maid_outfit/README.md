@@ -207,7 +207,7 @@ The two dress halves print in one piece with black and white together. For two c
 
     Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it.  
-    Turn the body, then tilt and lower the head slowly.  
+    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front neckline.  
     If anything rubs or catches, switch it off, take that piece off and sand it.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off.  
     To undress it, pull the halves apart at the skirt's sides.

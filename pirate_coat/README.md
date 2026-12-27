@@ -196,7 +196,7 @@ Nothing needs supports.
     Put on the pirate hat from Pollen's Accessory Pack if you have it, which snaps onto that kit's own head magnets.  
     Check that you can reach Reachy's power switch with the coat on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it.  
-    Turn the body, then tilt and lower the head slowly. Move the antennas too.  
+    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front neckline. Move the antennas too.  
     If anything rubs or catches, switch it off, take the coat off and sand that spot.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the coat off.  
     To undress it, pull the halves apart at the sleeves.
