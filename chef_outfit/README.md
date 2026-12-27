@@ -42,7 +42,7 @@ The jacket is two halves that go around the body and close with magnets, so noth
   - `plate_7.3mf`: Egg yolk (yellow)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
-- `test_pieces`: print and try these first
+- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -69,20 +69,25 @@ Nothing needs supports.
 
 1. **Print the test pieces first**
 
-    Print the files in `test_pieces`: the front, the back, and three plugs. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
+    From `test_pieces`, print `test_front`, `test_back` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
-    Without glue, slide a magnet into the front and back test blocks and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
+    Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
-    Once the small parts are printed, try a button in the square hole in the outside of the front test block. It should go in with a light push and sit flat.  
-    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both jacket halves. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    Once the small parts are printed, try a button in the square hole in the outside of `test_front`. It should go in with a light push and sit flat.  
+    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both jacket halves, but never above 10.7 mm, or the plugs can slip out.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both jacket halves, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
-    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack.  
-    If it does, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
+    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
+    If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 3. **Set up the plates, one color each**
 
@@ -91,7 +96,7 @@ Nothing needs supports.
     Cream: the jacket front and the jacket back on a plate each. The gloved hand, egg white and eight magnet plugs share another.  
     Red: neckerchief, striped apron, pocket and oven mitt.  
     Dark gray: six buttons, whisk and frying pan. Brown: the wooden spoon. Yellow: the egg yolk.  
-    The jacket halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The jacket halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 4. **Put the right side on the bed**
 
@@ -100,7 +105,7 @@ Nothing needs supports.
     Neckerchief: upside down, on its flat top. Striped apron: upside down, on its waistband. Pocket: on its flat bottom.  
     Oven mitt and gloved hand: standing on their cuffs, fingers up.  
     Frying pan, whisk and wooden spoon: on their flat backs. Egg white and yolk: flat side down.  
-    Buttons: outside face down, pegs up. Magnet plugs: either flat side down, with the two thin slits clear.  
+    Buttons: outside face down, pegs up. Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     Give everything but the jacket halves a 5 mm brim, and let it cool before you lift it off. The apron is tall and thin, so print it slowly.
 
 ### Steps to make it
@@ -109,15 +114,15 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and holes.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both jacket halves. Clear the small notch on each side of every slot too, since the plugs hook into them.
+    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both jacket halves. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
+    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished jacket. If a child or pet may have swallowed one, get emergency medical help at once.  
     Two slots open at the hem. The other two open downward, up inside the sleeves: turn the half upside down, and reach in from its open side.  
     Slide a magnet all the way into each slot. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Inside the sleeves, press with the blunt end of the marker.  
-    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
-    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished jacket.
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. Inside the sleeves, press with the blunt end of the marker.  
+    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
 
@@ -129,7 +134,7 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it, as you did on the front.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it, as you did on the front. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.  
     Then lock spare magnets away.

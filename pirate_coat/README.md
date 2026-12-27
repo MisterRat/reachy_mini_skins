@@ -19,7 +19,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 317 g of PLA (261 g navy, 16 g gold, 28 g brown, 15 g cream), no supports. PETG works too.
+- About 314 g of PLA (257 g navy, 16 g gold, 28 g brown, 14 g cream), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons; marker
@@ -35,7 +35,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
   - `plate_6.3mf`: Braids, buttons, buckle, epaulettes, spyglass and coins (gold)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something.
-- `test_pieces`: print and try these first
+- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -67,26 +67,29 @@ Nothing needs supports.
 
 1. **Print the test pieces first**
 
-    Print the files in `test_pieces`: the front, the back, the braid, and three plugs. They're small copies of the real slots, pegs and pins, and aren't part of the coat.  
+    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
+    Print these files from `test_pieces`: `test_front`, `test_back`, `test_braid`, and three of `test_plug_x3`. They're small copies of the real slots, pegs and pins, and aren't part of the coat.  
+    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the hardest slots on the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Without glue, slide a magnet into each block and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
-    Push the test braid's flat peg and round pin into the front block. Once the gold parts are printed, try a button in its square hole. All of it should fit with a light push.  
-    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both coat halves. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    Push `test_braid`'s flat peg and round pin into the front block. Once the gold parts are printed, try a button in its square hole. All of it should fit with a light push.  
+    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both coat halves. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both coat halves, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
-    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug must not move or crack.  
-    If it does, don't seal the coat. Either way, keep the test blocks locked away: they hold strong magnets.
+    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
+    If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
 
 3. **Set up the plates, one color each**
 
     No plate needs two colors.  
     Navy: the coat front on one plate, and the coat back on another. The magnet plugs fit beside either, or on their own.  
     Gold, brown and cream: a plate for each, with all the parts of that color.  
-    The coat halves stand hem down. Each is about 211 mm wide, so center it on the 220 mm bed, with a brim of 3 mm at most.
+    The coat halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed, with a brim of 3 mm at most.
 
 4. **Put the right side on the bed**
 
@@ -96,7 +99,7 @@ Nothing needs supports.
     Braids: standing on their long edge. Spyglass: on its large end. Rolled map: on end. Spyglass loop: on its lower edge. Give all of these a 5 mm brim.  
     Pouch: flat base down, with a brim. Coins: flat side down.  
     Epaulettes, buttons and buckle: outside face down, pegs up, with a brim on the buttons.  
-    Magnet plugs: either flat side down, with the two thin slits clear.
+    Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.
 
 ### Steps to make it
 
@@ -104,15 +107,15 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pins and holes.  
     Try every piece dry before you glue it. Every glued piece has a flat peg and a round one, or square ones for buttons. Each flat peg is turned its own way. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a pin.  
-    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one in the top of each shoulder, on both halves. Clear the small notch on each side of every slot too, since the plugs hook into them.
+    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one in the top of each shoulder, on both halves. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
+    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished coat. If a child or pet may have swallowed one, get emergency medical help at once.  
     Do this before the epaulettes go on, since they cover two of the slots.  
     Slide a magnet into each slot, two from the hem and two from the shoulders. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
-    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
-    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants.
+    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
 
@@ -124,7 +127,7 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.
 
@@ -196,7 +199,7 @@ Nothing needs supports.
     Put on the pirate hat from Pollen's Accessory Pack if you have it, which snaps onto that kit's own head magnets.  
     Check that you can reach Reachy's power switch with the coat on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it.  
-    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front neckline. Move the antennas too.  
+    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. Move the antennas too.  
     If anything rubs or catches, switch it off, take the coat off and sand that spot.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the coat off.  
     To undress it, pull the halves apart at the sleeves.

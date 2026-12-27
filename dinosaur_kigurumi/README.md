@@ -37,7 +37,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
   - `plate_5.3mf`: Spikes, pupils and buttons (dark green)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something.
-- `test_pieces`: print and try these first
+- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -66,20 +66,25 @@ Nothing needs supports.
 
 1. **Print the test pieces first**
 
-    Print the files in `test_pieces`: the front, the back, and three plugs. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
+    From `test_pieces`, print `test_front`, `test_back` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the hardest slots on the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
-    Without glue, slide a magnet into the front and back test blocks and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
+    Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
-    Once the small parts are printed, try a claw on the blade of the front test block and a button in its square hole. Both should go on with a light push.  
-    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both suit halves and the dino hat. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    Once the small parts are printed, try a claw on the blade of `test_front` and a button in its square hole. Both should go on with a light push.  
+    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both suit halves and the dino hat, but never above 10.7 mm, or the plugs can slip out.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both suit halves and the dino hat, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
-    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack.  
-    If it does, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
+    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
+    If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 3. **Set up the plates, one color each**
 
@@ -88,7 +93,7 @@ Nothing needs supports.
     Green: the suit front and the suit back on a plate each. The dino hat, tail and ten magnet plugs share another.  
     Dark green: three spike strips, two pupils and four buttons.  
     Cream: belly, teeth, two eyes and ten claws.  
-    The suit halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The suit halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 4. **Put the right side on the bed**
 
@@ -98,8 +103,8 @@ Nothing needs supports.
     Tail: flat base down. Spike strips: on their side.  
     Teeth: flat back edge down, points up. Claws: flat base down, points up.  
     Buttons and pupils: outside face down. Eyes: flat back down.  
-    Magnet plugs: either flat side down, with the two thin slits clear.  
-    Give the belly, spikes and all small parts a 5 mm brim, and let them cool before you lift them off.
+    Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
+    Give the belly, spikes and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off.
 
 ### Steps to make it
 
@@ -107,14 +112,14 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and grooves.  
     Try every piece dry before you glue it. The belly, tail and spikes each fit only their own place, one way round. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one inside each shoulder, on both suit halves, and two in the back of the dino hat. The shoulder ones open on the inside of the suit, next to the flat face. They print lying across, so scrape off any strings that hang from their roofs. Clear the small notch on each side of every slot too, since the plugs hook into them.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one inside each shoulder, on both suit halves, and two in the back of the dino hat. The shoulder ones open on the inside of the suit, next to the flat face. They print lying across, so scrape off any strings that hang from their roofs. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
+    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and hat. If a child or pet may have swallowed one, get emergency medical help at once.  
     Slide a magnet into each slot: two up from the hem, and two from inside the suit, outward into the shoulders. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
-    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
-    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and hat.
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
 
@@ -126,7 +131,7 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.  
     Then lock spare magnets away.
@@ -163,7 +168,7 @@ Nothing needs supports.
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the dino hat, with no glue.  
     Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
+    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
