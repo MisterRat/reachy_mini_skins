@@ -1,6 +1,6 @@
 # 👗 Reachy Mini Skins
 
-<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket, a pirate coat, a fairy ballerina outfit, a queen's gown, a king's robe, a dinosaur kigurumi, a wizard outfit, a chef outfit, a bumblebee kigurumi, a mad scientist outfit and an astronaut outfit" width="800">
+<img src="reachy-mini-skins.png" alt="Reachy Mini in a maid outfit, a biker jacket, a pirate coat, a fairy ballerina outfit, a queen's gown, a king's robe, a dinosaur kigurumi, a wizard outfit, a chef outfit, a bumblebee kigurumi, a mad scientist outfit, an astronaut outfit and a detective outfit" width="800">
 
 Printable outfits for [Reachy Mini](https://github.com/pollen-robotics/reachy_mini), and the files to design your own. Each one is two halves that close around the body with magnets, so nothing is glued to the robot.
 
@@ -20,6 +20,7 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="bumblebee_kigurumi/reachy-mini-skin-bumblebee.png" width="140"> | **[Bumblebee kigurumi](bumblebee_kigurumi)** | yellow, black, cream | about 435 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/bumblebee_kigurumi.zip) |
 | <img src="mad_scientist_outfit/reachy-mini-skin-mad-scientist.png" width="140"> | **[Mad scientist outfit](mad_scientist_outfit)** | white, orange, green, charcoal, purple, pale blue | about 399 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/mad_scientist_outfit.zip) |
 | <img src="astronaut_outfit/reachy-mini-skin-astronaut.png" width="140"> | **[Astronaut outfit](astronaut_outfit)** | white, silver gray, blue, orange | about 406 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/astronaut_outfit.zip) |
+| <img src="detective_outfit/reachy-mini-skin-detective.png" width="140"> | **[Detective outfit](detective_outfit)** | tweed brown, dark brown, green, brass, pale blue | about 385 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/detective_outfit.zip) |
 | | **[Base files](base_files)** | | to design your own | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/base_files.zip) |
 
 **To download one skin, click its ZIP link above.** It is always the newest version. All of them are also on the [Downloads page](https://github.com/MisterRat/reachy_mini_skins/releases/tag/downloads).
