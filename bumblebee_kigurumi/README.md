@@ -1,10 +1,10 @@
 ## 🐝 Bumblebee kigurumi
 
-<img src="reachy-mini-skin-bumblebee.png" alt="Reachy Mini in a fuzzy yellow and black bumblebee suit with a small sleepy bee hat" width="250" align="left">
+<img src="reachy-mini-skin-bumblebee.png" alt="Reachy Mini in a loose yellow bee onesie with soft cloth folds, black stripes, a fluffy cream collar and a small sleepy bee hat" width="250" align="left">
 
-A round, furry-looking bee onesie with two wide black stripes, a fluffy cream collar, stubby arms, little feet and a blunt, round stinger. Two small pairs of wings click into a raised knot in the middle of the back, and come off again. On top sits a small sleepy bee face with two bobble feelers.
+A loose, baggy bee onesie with soft folds like real cloth, two black stripes that crease along with it, a fluffy cream collar, stubby arms, little feet and a blunt, round stinger. Two small pairs of wings click into a gathered knot in the middle of the back, and come off again. On top sits a small sleepy bee hat with two bobble feelers.
 
-The suit is two halves that go around the body and close with magnets, so nothing is glued to the robot. The hat holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. Everything that is glued has pegs or a shaped seat, and every plate is one color.
+The suit is two halves that go around the body and close with magnets, so nothing is glued to the robot. The hat holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. Its magnets are hidden in a small block that is glued up inside the hat. Everything that is glued has pegs or a shaped seat, and every plate is one color.
 
 <br clear="left">
 
@@ -19,11 +19,11 @@ The suit is two halves that go around the body and close with magnets, so nothin
 >
 > **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
-<img src="reachy-mini-skin-bumblebee-back.png" alt="Reachy Mini in a fuzzy yellow and black bumblebee suit with a small sleepy bee hat, from the back" width="250">
+<img src="reachy-mini-skin-bumblebee-back.png" alt="Reachy Mini in a loose yellow bee onesie with soft cloth folds, black stripes, a fluffy cream collar and a small sleepy bee hat, from the back" width="250">
 
 ### What you need
 
-- About 435 g of PLA (309 g yellow, 86 g black, 40 g cream), no supports. PETG works too.
+- About 451 g of PLA (314 g yellow, 99 g black, 39 g cream), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -33,14 +33,14 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
   - `plate_1.3mf`: Suit front (yellow)
-  - `plate_2.3mf`: Suit back, bee hat and magnet plugs (yellow)
-  - `plate_3.3mf`: Lower back stripe with the stinger (black)
-  - `plate_4.3mf`: Front stripes, buttons, one foot, one feeler, one eye and the smile (black)
-  - `plate_5.3mf`: Arms, upper back stripes, hat stripe, and the other foot, feeler and eye (black)
+  - `plate_2.3mf`: Suit back, bee hat, hat base and magnet plugs (yellow)
+  - `plate_3.3mf`: Lower back stripe with the stinger, upper front stripe and one foot (black)
+  - `plate_4.3mf`: Lower front stripe, upper back stripes, arms, hat stripe, eyes and the other foot (black)
+  - `plate_5.3mf`: Feelers, smile and buttons (black)
   - `plate_6.3mf`: Collar, wings and cheeks (cream)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
-- `test_pieces`: print and try these first
+- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -49,6 +49,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `suit_front.stl` | 1 | yellow | 3 walls, 15% infill, 0.2 mm layers |
 | `suit_back.stl` | 1 | yellow | 3 walls, 15% infill, 0.2 mm layers |
 | `bee_hat.stl` | 1 | yellow | 2 walls, 8% infill, 0.2 mm layers |
+| `hat_base.stl` | 1 | yellow | 3 walls, 20% infill, 0.2 mm layers |
 | `magnet_plug_x10.stl` | 10 | yellow | 3 walls, 100% infill, 0.2 mm layers |
 | `lower_stripe_front.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
 | `lower_stripe_back.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
@@ -78,27 +79,32 @@ Nothing needs supports.
 
 1. **Print the test pieces first**
 
-    Print the files in `test_pieces`: the front, the back, the wing socket, the wing foot, and three plugs. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
+    From `test_pieces`, print `test_front`, `test_back`, `test_wing_socket`, `test_wing_foot` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
-    Without glue, slide a magnet into the front and back test blocks and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
+    Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
-    The wing foot should click down into the wing socket, and pull out again with a light tug, well before you could lift Reachy by it. Turned round, it won't go in. Do it ten times: if it cracks, falls out or takes real force to pull, don't print the wings yet.  
-    Once the small parts are printed, try a button in the square hole in the outside of the front test block. It should go in with a light push.  
-    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both suit halves and the bee hat. Never go above 10.7 mm: in wider slots the plugs can slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    `test_wing_foot` should click down into `test_wing_socket`, and pull out again with a light tug, well before you could lift Reachy by it. Turned round, it won't go in. Do it ten times: if it cracks, falls out or takes real force to pull, don't print the wings yet.  
+    Once the small parts are printed, try a button in the square hole in the outside of `test_front`. It should go in with a light push.  
+    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both suit halves and the hat base, but never above 10.7 mm, or the plugs can slip out.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in or never clicks, stop and change how far the plug's hooks stick out in its STEP file (now 0.55 mm, and never less). Then reprint the test blocks and plugs, and start the click and drop tests again.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both suit halves and the hat base, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
-    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack.  
-    If it does, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
+    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
+    If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.  
+    If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 3. **Set up the plates, one color each**
 
     No plate needs two colors.  
-    In your slicer's preview, check the skin over every magnet slot in the suit halves and the bee hat: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
-    Yellow: the suit front and the suit back on a plate each. The bee hat and ten magnet plugs share another.  
+    In your slicer's preview, check the skin over every magnet slot in the suit halves and the hat base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
+    Yellow: the suit front and the suit back on a plate each. The bee hat, the hat base and ten magnet plugs share another.  
     Black: five stripes, two arms, two feet, three buttons, and the hat's stripe, two feelers, two eyes and smile. They may need two plates.  
     Cream: the two collar pieces, two wing pairs and two cheeks.  
     The suit halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
@@ -107,12 +113,12 @@ Nothing needs supports.
 
     No part needs supports, so turn them off.  
     Suit halves: hem down. The tops of the grooves for the stripes hang over by about 2 mm, so trim any droopy strings there.  
-    Bee hat: standing on its flat back, face up. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
-    Stripes: standing on their lower edges. Collar pieces: upside down, on their flat tops.  
+    Bee hat: the way it is worn, flat underside down. The chin and the hollow inside slope at about 45 degrees. Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
+    Stripes: standing on their flat lower edges, which slope a little, so let the slicer lay that edge flat. Collar pieces: upside down, on their flat tops.  
     Arms: standing on their cuffs. Feet: on their soles.  
     Wings, eyes, smile, feelers and cheeks: flat back down. Hat stripe: on its side.  
-    Buttons: outside face down, pegs up. Magnet plugs: either flat side down, with the two thin slits clear.  
-    Give the stripes, collar and all small parts a 5 mm brim, and let them cool before you lift them off. The long stripes are thin, so print them slowly.
+    Buttons: outside face down, pegs up. Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
+    Give the stripes, collar and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off. The long stripes are thin, so print them slowly.
 
 ### Steps to make it
 
@@ -120,15 +126,15 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and grooves. Sand any sharp point on the wings and feelers.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both suit halves, and two in the back of the bee hat. Clear the small notch on each side of every slot too, since the plugs hook into them.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both suit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
+    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and hat. If a child or pet may have swallowed one, get emergency medical help at once.  
     Two slots open at the hem. The other two open downward, up inside the sleeves: turn the half upside down, and reach in from its open side.  
     Slide a magnet all the way into each slot. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Inside the sleeves, press with the blunt end of the marker.  
-    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.  
-    Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and hat.
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. Inside the sleeves, press with the blunt end of the marker.  
+    Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
 
@@ -140,14 +146,14 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it, as you did on the front.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it, as you did on the front. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.  
     Then lock spare magnets away.
 
 5. **Glue on the four front pieces**
 
-    The long stripe goes in the lower groove, and the shorter one in the groove between the arms. The fluffy collar goes under the neckline, scalloped edge down.  
+    The stripes are bands of the same loose cloth, so their folds run on from the suit's. The long one goes in the lower groove, and the shorter one in the groove between the arms. The fluffy collar goes under the neckline, scalloped edge down.  
     The two feet go in the hollows at the hem, toes forward. Left and right differ, and each fits only its own side.  
     Every piece has one flat and one round peg, so it fits only its own place, one way round.  
     Put a dab of glue on each peg and a thin line along the back, then press the piece straight on. Keep glue off the flat faces where the halves meet.
@@ -161,13 +167,28 @@ Nothing needs supports.
 
 7. **Glue on the back stripes and collar**
 
-    The stripe with the round stinger goes in the lower groove, stinger tipped up. The two short stripes go on either side of the raised yellow knot, and the other collar piece under the neckline.  
+    The stripe with the round stinger goes in the lower groove, stinger tipped up. The two short stripes go on either side of the gathered yellow knot in the middle, and the other collar piece under the neckline.  
     The short stripes are a left and a right, and each fits only its own side.  
     Keep glue out of the two wing sockets on top of the knot.  
     Then look inside the back half, and wipe off or sand down any glue that came through.  
     Let all the glue dry fully before the halves go near each other.
 
-8. **Put the bee hat together**
+8. **Seal the hat's magnets**
+
+    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no glue. Leave the bee hat itself off for now.  
+    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
+    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
+    Lock spare magnets away.
+
+9. **Put the hat together**
+
+    Do this only once both hat magnets pull and their glue is dry, since the hat closes over them.  
+    Turn the bee hat over and try the base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the hat's.  
+    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The hat covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Let it dry fully.
+
+10. **Put the bee face together**
 
     The black stripe goes down over the head into its groove. It has one tab, off to one side, so it goes in only one way round.  
     The feelers stand in the two holes on top, curving outward, flat side to the back. Each foot has a missing corner, so it fits only its own hole.  
@@ -175,36 +196,28 @@ Nothing needs supports.
     The two cheeks are the same, and go in the round hollows, flat side down.  
     Use tiny dabs of glue and tweezers, and let it dry before you turn the hat over.
 
-9. **Seal the hat's magnets**
-
-    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the bee hat, with no glue.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it.  
-    For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
-    Lock spare magnets away.
-
-10. **Dress Reachy, front half first**
+11. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
     Hold the front half against the body by the sleeves, clear of the dark foot.  
     Then bring in the back half, with the front's four pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
     Never lift Reachy by the suit, arms, wings or hat, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
-11. **Click in the two wing pairs**
+12. **Click in the two wing pairs**
 
     Don't glue these: they click in and pull off again, so take them off to store the outfit.  
     Both stand side by side in the knot in the middle of the back, with the bigger wing up and pointing outward. Each pair fits only its own side, and won't go in turned round.  
     Hold a pair by its thick root, never by the thin edges. Bring it in from behind, just above its socket, then push it down along the slope of the back until it clicks.  
     To take it off, hold the suit and pull the root back up the same way. They're meant to let go before Reachy lifts, so never pick Reachy up by them.
 
-12. **Set the bee hat on**
+13. **Set the bee hat on**
 
-    Lower it onto the middle of the head, face to the front and antennas behind it, until the magnets catch. It should sit level.  
-    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the middle two are under the chin with a gap of about 11 mm.  
+    Lower it onto the middle of the head, face to the front and antennas behind it, until the magnets catch. It should sit level, with its lower edge just above the head all round.  
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the middle two are under the chin, which slopes up and away from them, with a gap of about 4 mm.  
     To take it off, hold the head still with one hand and lift the hat by its sides with the other, not by the feelers.  
     The magnets only hold it in place: don't carry or turn Reachy by the hat.
 
-13. **Check that Reachy moves freely**
+14. **Check that Reachy moves freely**
 
     The suit and its wings and stinger turn with the body, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
     Keep Reachy well back from the table's edge, and don't lean or press on the feet, wings, stinger or hem: dressed, it could tip over.  
@@ -218,9 +231,9 @@ Nothing needs supports.
     On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     To undress it, lift the hat off and pull the wings up out of the knot, then pull the halves apart at the sleeves.
 
-14. **Check the magnets before each use**
+15. **Check the magnets before each use**
 
-    Press and tug the plastic around all ten magnets, and the plugs you can see: four at the hem and two in the back of the hat. The other four are up inside the sleeves, so take the suit off and look in from the open side of each half. Nothing should stick out or move.  
+    Press and tug the plastic around all ten magnets, and the plugs you can see: the four at the hem. The hat's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. The other four are up inside the sleeves, so take the suit off and look in from the open side of each half. Nothing should stick out or move.  
     Check all ten the same way after any fall, including the four inside.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  
