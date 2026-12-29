@@ -25,8 +25,8 @@ The jacket is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 349 g of PLA (286 g cream, 50 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
-- 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
+- About 339 g of PLA (273 g cream, 51 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
+- 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 4 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons and egg yolk; marker
 
@@ -41,7 +41,7 @@ The jacket is two halves that go around the body and close with magnets, so noth
   - `plate_6.3mf`: Wooden spoon (brown)
   - `plate_7.3mf`: Egg yolk (yellow)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The jacket back and jacket front are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -70,8 +70,8 @@ Nothing needs supports.
 1. **Print the test pieces first**
 
     Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
-    From `test_pieces`, print `test_front`, `test_back` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
-    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    From `test_pieces`, print `test_front`, `test_back`, `test_shoulder_front`, `test_shoulder_back` and five copies of `test_plug_x5`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Print the blocks as the files lie, with a 5 mm brim, since that copies the real parts: the first two slot mouth down, like the slots at the hem, and the shoulder pair slot mouth sideways, like the slots at the shoulders. Do every test below with both pairs. Then clear any sagging strands from the slot mouths and notches.  
     Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
     Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
@@ -114,14 +114,14 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and holes.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both jacket halves. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
+    The eight magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both jacket halves. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished jacket. If a child or pet may have swallowed one, get emergency medical help at once.  
-    Two slots open at the hem. The other two open downward, up inside the sleeves: turn the half upside down, and reach in from its open side.  
+    Two slots open at the hem. The other two open on the inside of the jacket, one behind each shoulder, and run outward into it: reach in from the half's open side.  
     Slide a magnet all the way into each slot. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. Inside the sleeves, press with the blunt end of the marker.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. At the shoulders, press outward from inside with the blunt end of the marker, and hold the shoulder from outside with your other hand. Those plugs must not stand out past the inside of the jacket by more than 0.3 mm, or they'll rub on Reachy.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
@@ -168,7 +168,7 @@ Nothing needs supports.
 9. **Glue on the oven mitt and pan hand**
 
     First glue the frying pan's handle into the gloved hand, egg side out. The handle is wedge-shaped, so it goes in only the right side up. Let it set.  
-    Then glue the oven mitt to the sleeve on the left, as you look at the jacket, and the gloved hand to the sleeve on the right.  
+    Then glue the oven mitt, thumb on top, to the sleeve on the left, as you look at the jacket, and the gloved hand to the sleeve on the right.  
     Each has one upright and one round hole that fit only the pegs on its own sleeve. Push it straight on from the front, toward the back of the jacket, since that's the way the pegs point.  
     Then look inside the front half. Wipe off or sand down any glue that came out there.  
     Let all the glue dry fully before the halves go near each other.
@@ -194,15 +194,15 @@ Nothing needs supports.
     Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up, since the head drops then.  
     Turn the body, then tilt and lower the head slowly.  
     With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. Tipped back and leaned over, or asleep, it comes within about 2 mm of the neckline.  
-    When the antennas hang far down they can touch the back, sooner if the head is tipped back. Avoid that in your own programs.  
+    When the antennas hang far down they can touch the back, sooner if the head is tipped back, or an arm or hand if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, switch it off and take the jacket off.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     This is a decoration, not kitchen gear. Keep dressed Reachy away from stoves, ovens and real cooking, and never use the mitt or the pan, or put food on any of it.  
-    To undress it, take off any hat, then pull the halves apart at the sleeves, not by the mitt or the pan.
+    To undress it, take off any hat. Hold the front half by its sides and the back half behind the shoulders, and pull them apart. Never pull on an arm, the mitt or the pan.
 
 13. **Check the magnets before each use**
 
-    Press and tug the plastic around all eight magnets, and the four plugs you can see at the hem. The other four are up inside the sleeves, so take the jacket off and look in from the open side of each half. Nothing should stick out or move.  
+    Press and tug the plastic around all eight magnets, and the four plugs you can see at the hem. The other four are on the inside, behind the shoulders, so take the jacket off and look in from the open side of each half. Nothing should stick out or move.  
     Check all eight the same way after any fall, including the four inside.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  

@@ -23,8 +23,8 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 414 g of PLA (316 g white, 44 g silver gray, 46 g blue, 10 g orange), no supports. PETG works too.
-- 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
+- About 401 g of PLA (301 g white, 44 g silver gray, 46 g blue, 10 g orange), no supports. PETG works too.
+- 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 4 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the dials, buttons and emblems; marker
@@ -33,13 +33,12 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
   - `plate_1.3mf`: Suit front (white)
-  - `plate_2.3mf`: Suit back (white)
-  - `plate_3.3mf`: Space cap, hat base, gauge face and magnet plugs (white)
-  - `plate_4.3mf`: Belt, gloves, boots, buttons, planet patch, comet and cap stripe (blue)
-  - `plate_5.3mf`: Neck ring, chest panel, backpack, buckle, wrench and dish (silver gray)
-  - `plate_6.3mf`: Hoses, dials, comet patch, ringed planet, torch and aerial (orange)
+  - `plate_2.3mf`: Suit back, space cap, hat base, gauge face and magnet plugs (white)
+  - `plate_3.3mf`: Belt, gloves, boots, buttons, planet patch, comet and cap stripe (blue)
+  - `plate_4.3mf`: Neck ring, chest panel, backpack, buckle, wrench and dish (silver gray)
+  - `plate_5.3mf`: Hoses, dials, comet patch, ringed planet, torch and aerial (orange)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The suit front, front neck ring, left glove and right glove are the exceptions: they are made of many small flat faces.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The suit front, suit back, front neck ring, left glove and right glove are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -83,8 +82,8 @@ Nothing needs supports.
 1. **Print the test pieces first**
 
     Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
-    From `test_pieces`, print `test_front`, `test_back` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
-    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the real parts. Then clear any sagging strands from the slot mouths and notches.  
+    From `test_pieces`, print `test_front`, `test_back`, `test_shoulder_front`, `test_shoulder_back` and five copies of `test_plug_x5`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
+    Print the blocks as the files lie, with a 5 mm brim, since that copies the real parts: the first two slot mouth down, like the slots at the hem, and the shoulder pair slot mouth sideways, like the slots at the shoulders. Do every test below with both pairs. Then clear any sagging strands from the slot mouths and notches.  
     Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
     Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
@@ -130,14 +129,14 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and trays. Sand any sharp point on the dish, aerial and patches.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both suit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both suit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished suit and cap. If a child or pet may have swallowed one, get emergency medical help at once.  
-    Two slots open at the hem. The other two open downward, up inside the sleeves: turn the half upside down, and reach in from its open side.  
+    Two slots open at the hem. The other two open on the inside of the suit, one behind each shoulder, and run outward into it: reach in from the half's open side.  
     Slide a magnet all the way into each slot. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. Inside the sleeves, press with the blunt end of the marker.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked. At the shoulders, press outward from inside with the blunt end of the marker, and hold the shoulder from outside with your other hand. Those plugs must not stand out past the inside of the suit by more than 0.3 mm, or they'll rub on Reachy.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
@@ -212,7 +211,7 @@ Nothing needs supports.
 12. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
-    Hold the front half against the body by the sleeves, clear of the dark foot.  
+    Hold the front half against the body by the sides, clear of the dark foot.  
     Then bring in the back half, with the front's four pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
     Never lift Reachy by the suit, gloves, backpack or cap, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
@@ -235,11 +234,11 @@ Nothing needs supports.
     The antennas should clear the cap all the way round. When they hang almost straight down they can touch the backpack, the neck ring or the back, sooner if the head is tipped back, and a glove if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, or the cap slips, switch it off and take that piece off.  
     On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
-    To undress it, lift the cap off, then pull the halves apart at the sleeves.
+    To undress it, lift the cap off, then hold the front half by its sides and the back half behind the shoulders, and pull them apart. Never pull on an arm, the gloves or anything they hold.
 
 15. **Check the magnets before each use**
 
-    Press and tug the plastic around all ten magnets, and the plugs you can see: the four at the hem. The cap's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. The other four are up inside the sleeves, so take the suit off and look in from the open side of each half. Nothing should stick out or move.  
+    Press and tug the plastic around all ten magnets, and the plugs you can see: the four at the hem. The cap's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. The other four are on the inside, behind the shoulders, so take the suit off and look in from the open side of each half. Nothing should stick out or move.  
     Check all ten the same way after any fall, including the four inside.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  

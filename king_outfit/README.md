@@ -23,7 +23,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 373 g of PLA (249 g crimson, 73 g white, 27 g black, 26 g gold), no supports. PETG works too.
+- About 371 g of PLA (245 g crimson, 73 g white, 27 g black, 26 g gold), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the gems; marker
@@ -39,7 +39,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
   - `plate_6.3mf`: Black tails for the front of the cape and the borders (black)
   - `plate_7.3mf`: Tunic, buckle, medallion, back emblem, chains and scepter (gold)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The robe back is an exception: it is made of many small flat faces. The right chain is the exception: it is made of many small flat faces.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The robe back, robe front and right chain are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -138,7 +138,7 @@ Nothing needs supports.
     Keep loose magnets away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. The same goes for the finished robe. If a child or pet may have swallowed one, get emergency medical help at once.  
     Do this before the shoulder pieces go on, since they cover two of the slots.  
     Slide a magnet into each slot, two from the hem and two from the shoulders. In this half, either way round is right.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. At the shoulders, press with the blunt end of a marker, and let its edge hang over the slot's open side. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Let it dry. A plug isn't meant to come out again, so check that its magnet is in first.
 
 3. **Test the back half's magnets**
@@ -151,7 +151,7 @@ Nothing needs supports.
 4. **Seal the back half's magnets**
 
     Do this only once all four pull, since you can't turn them afterwards.  
-    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. At the shoulders, press with the blunt end of a marker, and let its edge hang over the slot's open side. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Test again before the glue sets, with a scrap of baking paper between the halves so that they can't stick together.  
     Let everything dry fully.  
     Then lock spare magnets away.
@@ -210,7 +210,7 @@ Nothing needs supports.
 13. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
-    Hold the front half against the body by the sleeves, clear of the dark foot.  
+    Hold the front half against the body by the sides, clear of the dark foot.  
     Then bring in the back half, sliding under the shoulder pieces, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
     Never lift Reachy by the robe, gloves or scepter, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
@@ -229,7 +229,7 @@ Nothing needs supports.
     Move the antennas too. They clear the robe until they hang far down, where they can touch the back, the shoulders or the sleeves, sooner if the head is tipped back, and a glove or the scepter if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, switch it off and take the robe off.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
-    To undress it, pull the halves apart at the sleeves.
+    To undress it, hold the front half by its sides and the back half behind the shoulders, and pull them apart. Never pull on an arm, the gloves or the scepter.
 
 16. **Check the magnets before each use**
 

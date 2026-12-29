@@ -23,7 +23,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 333 g of PLA (280 g purple, 40 g white, 14 g gold), no supports. PETG works too.
+- About 336 g of PLA (282 g purple, 40 g white, 14 g gold), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers; marker
@@ -37,7 +37,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
   - `plate_4.3mf`: Panel, necklace, collar, ermine trim, gloves and rose (white)
   - `plate_5.3mf`: Scrollwork, lacing, sleeve bands and rose stem (gold)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The lace collar is the exception: it is made of many small flat faces.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The gown back, gown front and lace collar are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -174,7 +174,7 @@ Nothing needs supports.
 10. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
-    Hold the front half against the body by the sleeves, clear of the dark foot.  
+    Hold the front half against the body by the sides, clear of the dark foot.  
     Then bring in the back half, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
     Never lift Reachy by the gown, gloves or rose, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
@@ -193,7 +193,7 @@ Nothing needs supports.
     Move the antennas too. They clear the collar and gown until they hang far down behind, where they can touch the collar, the back or the train, sooner if the head is tipped back, and a sleeve, a glove or the rose if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, switch it off and take the gown off.  
     On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
-    To undress it, pull the halves apart at the sleeves.
+    To undress it, hold the front half by its sides and the back half behind the shoulders, and pull them apart. Never pull on an arm, the gloves or the rose.
 
 13. **Check the magnets before each use**
 
