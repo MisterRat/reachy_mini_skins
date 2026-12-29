@@ -23,7 +23,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 451 g of PLA (314 g yellow, 99 g black, 39 g cream), no supports. PETG works too.
+- About 454 g of PLA (317 g yellow, 98 g black, 39 g cream), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -39,7 +39,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
   - `plate_5.3mf`: Feelers, smile and buttons (black)
   - `plate_6.3mf`: Collar, wings and cheeks (cream)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The suit back is the exception: it is made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.

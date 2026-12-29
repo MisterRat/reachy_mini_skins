@@ -25,7 +25,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 392 g of PLA (321 g black, 44 g white, 16 g gray, 11 g silver gray, 2 g gold), no supports. PETG works too.
+- About 395 g of PLA (324 g black, 44 g white, 16 g gray, 11 g silver gray, 2 g gold), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
