@@ -167,7 +167,7 @@ Nothing needs supports.
 
 9. **Glue on the oven mitt and pan hand**
 
-    First glue the frying pan's handle into the gloved hand, egg side out. The handle is wedge-shaped, so it goes in only the right side up. Let it set.  
+    First glue the frying pan's handle into the gloved hand, egg side up, so that the pan sits level. The handle is wedge-shaped, so it goes in only the right side up. Let it set.  
     Then glue the oven mitt, thumb on top, to the sleeve on the left, as you look at the jacket, and the gloved hand to the sleeve on the right.  
     Each has one upright and one round hole that fit only the pegs on its own sleeve. Push it straight on from the front, toward the back of the jacket, since that's the way the pegs point.  
     Then look inside the front half. Wipe off or sand down any glue that came out there.  
