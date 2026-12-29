@@ -4,7 +4,7 @@
 
 A denim shirt and jeans under a fringed tan vest, with a knotted red bandana, a wide belt with a big horseshoe buckle, and boot toes peeking out at the hem. One work glove holds a coiled lasso, and a cactus stands in front of a sunset on the back. On top sits a small brown cowboy hat with a curled brim.
 
-The outfit is two halves that go around the body and close with magnets, so nothing is glued to the robot. The hat holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. The back half prints in one color. Everything else is a separate piece with pegs or a shaped seat, so every plate is one color.
+The outfit is two halves that go around the body and close with magnets, so nothing is glued to the robot. The hat holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. Its magnets are hidden in a small block that is glued up inside the hat. The back half prints in one color. Everything else is a separate piece with pegs or a shaped seat, so every plate is one color.
 
 <br clear="left">
 
@@ -23,7 +23,7 @@ The outfit is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 404 g of PLA (265 g denim blue, 58 g suede tan, 53 g saddle brown, 14 g straw, 11 g red, 3 g gold), no supports. PETG works too.
+- About 401 g of PLA (266 g denim blue, 58 g suede tan, 52 g saddle brown, 14 g straw, 11 g red, 3 g gold), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -40,7 +40,7 @@ The outfit is two halves that go around the body and close with magnets, so noth
   - `plate_6.3mf`: Vest sides and gloves (suede tan)
   - `plate_7.3mf`: Lasso and pearl snaps (straw)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The outfit front and back are the exceptions: they are made of many small flat faces, so they are harder to edit.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -177,8 +177,8 @@ Nothing needs supports.
 10. **Seal the hat's magnets**
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no glue. Leave the hat itself off for now.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    The hat base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished hat would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
@@ -200,7 +200,8 @@ Nothing needs supports.
 13. **Set the hat on**
 
     Lower it onto the middle of the head, pinched end to the front and antennas behind it, until the magnets catch. It should sit level.  
-    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the brim curls up in front to leave the middle two open.  
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the front of the brim turns up over the middle two, with a gap of about 4.5 mm.  
+    The hat still hides part of the sound from above. Before you rely on it, test how well Reachy hears you with it on, from in front and from the side. If it hears poorly, take it off when you talk to Reachy.  
     To take it off, hold the head still with one hand and lift the hat by the sides of its crown with the other, not by the edge of the brim.  
     The magnets only hold it in place: don't carry or turn Reachy by the hat.
 

@@ -4,22 +4,26 @@
 
 A black biker jacket with silver zips, snaps and a belt buckle, and a small cap with a chain.
 
-The jacket is two halves that go around the body and close with magnets, so nothing is glued to the robot. All the silver parts are separate pieces with pegs, so every plate is one color. The cap snaps onto the magnets of Pollen's NFC module.
+The jacket is two halves that go around the body and close with magnets, so nothing is glued to the robot. All the silver parts are separate pieces with pegs, so every plate is one color. The cap holds with two magnets to Pollen's NFC module. Its magnets are hidden in a small block that is glued up inside the cap.
 
 <br clear="left">
 
 > [!WARNING]
 > **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
 >
-> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
+> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished jacket and cap. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
+>
+> **Give it room.** The jacket turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+>
+> **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
 <img src="reachy-mini-skin-biker-back.png" alt="Reachy Mini in a black biker jacket and cap, from the back" width="250">
 
 ### What you need
 
-- About 302 g of PLA (296 g black, 6 g silver), plus supports for the cap. PETG works too.
+- About 301 g of PLA (295 g black, 6 g silver), plus supports for the cap. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -171,8 +175,8 @@ Only the cap needs supports.
 12. **Seal the cap's magnets**
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the cap base, with no glue. Leave the cap itself off for now.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    The cap base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished cap would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both wide faces and the edges with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a cap that Reachy recognizes, also glue a 25 mm NFC tag in the middle of the round pocket underneath, once the cap is on its base.  
     Lock spare magnets away.
 
@@ -180,7 +184,7 @@ Only the cap needs supports.
 
     Do this only once both cap magnets pull and their glue is dry, since the cap closes over them.  
     Turn the cap over and try the base in the hollow, flat side out. One corner is cut away more than the others, so it goes in only one way round, until the two undersides are level.  
-    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside, and let it dry fully.
+    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The cap covers the ends of both plugs, so check them before you glue: level, and not moving. Let it dry fully.
 
 14. **Dress Reachy, front half first**
 
@@ -192,7 +196,8 @@ Only the cap needs supports.
 15. **Set the cap on**
 
     Lower it onto the middle of the head, visor to the front, until the magnets catch.  
-    Keep the four small microphone holes in front of the cap's band clear. The outer two are out in the open, past the ends of the visor. The middle two are under the short visor, with a gap of about 5 mm, and open to the front.  
+    Keep the four small microphone holes in front of the cap's band clear. The outer two are out in the open, past the ends of the visor. The middle two are under the short visor, with a gap of about 8 mm, and open to the front.  
+    The visor still hides part of the sound from above. Before you rely on it, test how well Reachy hears you with it on, from in front and from the side. If it hears poorly, take it off when you talk to Reachy.  
     To take it off, hold the head still with one hand and lift the cap by the sides of its band with the other, not by the visor.
 
 16. **Check that Reachy moves freely**

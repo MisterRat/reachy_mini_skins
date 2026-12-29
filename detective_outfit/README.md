@@ -4,7 +4,7 @@
 
 A brown tweed coat with a raised woven check and a short cape, a green scarf and big buttons. A notebook and pencil stick out of the hip pocket, next to a clue tag with a paw print. One glove holds a big brass magnifying glass, and a trail of raised footprints climbs up the back. On top sits a small checked deerstalker with a flat peak at the front and back, its ear flaps tied up under a bow.
 
-The coat is two halves that go around the body and close with magnets, so nothing is glued to the robot. The cap holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. The back half prints in one color. Everything else is a separate piece with pegs or a shaped seat, so every plate is one color.
+The coat is two halves that go around the body and close with magnets, so nothing is glued to the robot. The cap holds with two magnets to the NFC module from Pollen's Accessory Pack, which goes inside the robot's head. Its magnets are hidden in a small block that is glued up inside the cap. The back half prints in one color. Everything else is a separate piece with pegs or a shaped seat, so every plate is one color.
 
 <br clear="left">
 
@@ -25,7 +25,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 390 g of PLA (338 g tweed brown, 26 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
+- About 389 g of PLA (338 g tweed brown, 26 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -177,8 +177,8 @@ Nothing needs supports.
 9. **Seal the cap's magnets**
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the cap base, with no glue. Leave the cap itself off for now.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    The cap base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished cap would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Lock spare magnets away.
 
 10. **Put the checked cap together**
@@ -201,8 +201,8 @@ Nothing needs supports.
 12. **Set the checked cap on**
 
     Lower it onto the middle of the head, the bow's tails to the front and antennas behind it, until the magnets catch. It should sit level, with its lower edge just above the head.  
-    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the middle two are under the flat front peak, with a gap of about 7 mm.  
-    The peak hides part of the sound from above, slightly more than on the wizard hat. Before you rely on it, test how well Reachy hears you with the cap on, from in front and from the side. If it hears poorly, take the cap off when you talk to it.  
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the middle two are under the flat front peak, where the cap's edge arches up to leave a gap of about 4.5 mm.  
+    The peak hides part of the sound from above. Before you rely on it, test how well Reachy hears you with the cap on, from in front and from the side. If it hears poorly, take the cap off when you talk to it.  
     To take it off, hold the head still with one hand and lift the cap by its sides with the other, never by a peak or the bow.  
     The magnets only hold it in place: don't carry or turn Reachy by the cap.
 

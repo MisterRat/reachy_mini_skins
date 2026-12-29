@@ -4,7 +4,7 @@
 
 A midnight-blue robe with gold trim, stars and moons, a long white beard, and a rope belt that carries a spellbook and a potion bottle. A small, crooked pointed hat goes with it.
 
-The robe is two halves that go around the body and close with magnets, so nothing is glued to the robot. The back half prints in one color, with a raised moon and stars. The beard, belt and gold are separate pieces with pegs, so every plate is one color. The hat snaps onto the magnets of Pollen's NFC module.
+The robe is two halves that go around the body and close with magnets, so nothing is glued to the robot. The back half prints in one color, with a raised moon and stars. The beard, belt and gold are separate pieces with pegs, so every plate is one color. The hat holds with two magnets to Pollen's NFC module. Its magnets are hidden in a small block that is glued up inside the hat.
 
 <br clear="left">
 
@@ -23,7 +23,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 345 g of PLA (296 g midnight blue, 17 g gold, 12 g white, 15 g brown, 8 g green), no supports. PETG works too.
+- About 345 g of PLA (298 g midnight blue, 16 g gold, 12 g white, 15 g brown, 8 g green), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -34,7 +34,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
   - `plate_1.3mf`: Robe front (midnight blue)
   - `plate_2.3mf`: Robe back (midnight blue)
-  - `plate_3.3mf`: Hat brim, hat point and magnet plugs (midnight blue)
+  - `plate_3.3mf`: Pointed hat, hat base and magnet plugs (midnight blue)
   - `plate_4.3mf`: Beard (white)
   - `plate_5.3mf`: Rope belt, spellbook and cork (brown)
   - `plate_6.3mf`: Trim strips, sleeve rings, knot and tassels, hat band, stars and moons (gold)
@@ -49,8 +49,8 @@ In the file names, left and right are as you see them when you look at Reachy's 
 |---|---|---|---|
 | `robe_front.stl` | 1 | midnight blue | 3 walls, 15% infill, 0.2 mm layers |
 | `robe_back.stl` | 1 | midnight blue | 3 walls, 15% infill, 0.2 mm layers |
-| `hat_brim.stl` | 1 | midnight blue | 2 walls, 8% infill, 0.2 mm layers |
-| `hat_point.stl` | 1 | midnight blue | 2 walls, 8% infill, 0.2 mm layers |
+| `pointed_hat.stl` | 1 | midnight blue | 2 walls, 8% infill, 0.2 mm layers |
+| `hat_base.stl` | 1 | midnight blue | 3 walls, 20% infill, 0.2 mm layers |
 | `magnet_plug_x10.stl` | 10 | midnight blue | 3 walls, 100% infill, 0.2 mm layers |
 | `sleeve_ring_right.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `sleeve_ring_left.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
@@ -59,7 +59,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `trim_lower_right.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `trim_lower_left.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `knot_and_tassels.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
-| `hat_band.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
+| `hat_band.stl` | 1 | gold | 3 walls, 40% infill, 0.16 mm layers |
 | `star_x5.stl` | 5 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `moon_x3.stl` | 3 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `beard.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
@@ -82,13 +82,13 @@ Nothing needs supports.
     Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
     Once the small parts are printed, try a star in the star-shaped hollow of `test_front`, with its peg in the hole. It should drop in with a light push and stand a little proud.  
-    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both robe halves and the wizard hat, but never above 10.7 mm, or the plugs can slip out.  
+    If a peg is too tight, don't force it: lightly sand it. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both robe halves and the hat base, but never above 10.7 mm, or the plugs can slip out.  
     If you change how wide the magnet slots are or how far the plug's hooks stick out, print the test blocks and plugs again at that size, and repeat the click test and the drop test, before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both robe halves and the wizard hat, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both robe halves and the hat base, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
     Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
     If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.  
@@ -97,8 +97,8 @@ Nothing needs supports.
 3. **Set up the plates, one color each**
 
     No plate needs two colors.  
-    In your slicer's preview, check the skin over every magnet slot in the robe halves and the hat brim: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
-    Blue: the robe front and the robe back on a plate each. The hat brim, hat point and ten magnet plugs share another.  
+    In your slicer's preview, check the skin over every magnet slot in the robe halves and the hat base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
+    Blue: the robe front and the robe back on a plate each. The wizard hat, hat base and ten magnet plugs share another.  
     Gold: two sleeve rings, four trim strips, the knot and tassels, the hat band, five stars and three moons.  
     White: the beard. Brown: the rope belt, spellbook and cork. Green: the potion bottle.  
     The robe halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
@@ -107,11 +107,12 @@ Nothing needs supports.
 
     No part needs supports, so turn them off.  
     Robe halves: hem down.  
-    Hat brim: standing on its flat back edge. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots. Hat point: flat base down. Hat band: lower edge down.  
+    Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
+    Wizard hat: brim down, the way it's worn. The brim and the hollow inside slope at about 45 degrees. Hat band: on its flat lower edge.  
     Beard: upside down, on its flat top. Rope belt, spellbook, potion bottle, and knot and tassels: standing on their lower edges.  
     Gold trim strips: on a long edge. Sleeve rings, stars and moons: outside face down, pegs up. Cork: wide end down.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
-    Give the beard, belt, trim and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off.
+    Give the beard, belt, trim, hat base and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off.
 
 ### Steps to make it
 
@@ -119,7 +120,7 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and hollows.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both robe halves, and two in the back of the hat brim. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one up inside each sleeve, on both robe halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
@@ -170,20 +171,22 @@ Nothing needs supports.
     Then look inside the front half. The peg holes go right through, so wipe off or sand down any glue that came out there.  
     Let all the glue dry fully before the halves go near each other.
 
-9. **Put the wizard hat together**
+9. **Seal the hat's magnets**
 
-    Glue the crooked point onto the brim. Its two unlike sockets let it on only one way round.  
-    Then slide the gold band down over the point until it rests on the brim, with its buckle in front. A notch keeps it from turning.  
-    Last, glue the star and the moon into their hollows.  
-    Use small dabs of glue, and let it dry before you turn the hat over.
-
-10. **Seal the hat's magnets**
-
-    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat brim, with no glue.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no glue. Leave the hat itself off for now.  
+    The hat base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished hat would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
+
+10. **Put the wizard hat together**
+
+    Do this only once both hat magnets pull and their glue is dry, since the hat closes over them.  
+    Turn the hat over and try the base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the brim.  
+    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The hat covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Then slide the gold band down over the point until it rests on the small ledge, with its buckle in front. The gap in it fits over the tab at the back, and it sits a little higher in front.  
+    Last, glue the star and the moon into their hollows.  
+    Use small dabs of glue, and let it dry fully.
 
 11. **Dress Reachy, front half first**
 
@@ -195,8 +198,9 @@ Nothing needs supports.
 12. **Set the wizard hat on**
 
     Lower it onto the middle of the head, buckle to the front and antennas behind it, until the magnets catch. It should sit level.  
-    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the middle two are under the brim with a gap of about 11 mm.  
-    To take it off, hold the head still with one hand and lift the hat by its brim with the other, not by the thin point.  
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the front of the brim turns up over the middle two, with a gap of about 4.5 mm.  
+    The hat still hides part of the sound from above. Before you rely on it, test how well Reachy hears you with it on, from in front and from the side. If it hears poorly, take it off when you talk to Reachy.  
+    To take it off, hold the head still with one hand and lift the hat by the sides of its crown, just above the gold band, with the other, not by the edge of the brim or the thin point.  
     The magnets only hold it in place: don't carry or turn Reachy by the hat.
 
 13. **Check that Reachy moves freely**
@@ -215,7 +219,7 @@ Nothing needs supports.
 
 14. **Check the magnets before each use**
 
-    Press and tug the plastic around all ten magnets, and the plugs you can see: four at the hem and two in the back of the hat. The other four are up inside the sleeves, so take the robe off and look in from the open side of each half. Nothing should stick out or move.  
+    Press and tug the plastic around all ten magnets, and the plugs you can see: the four at the hem. The hat's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. The other four are up inside the sleeves, so take the robe off and look in from the open side of each half. Nothing should stick out or move.  
     Check all ten the same way after any fall, including the four inside.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  

@@ -25,7 +25,7 @@ The jacket is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 346 g of PLA (284 g cream, 50 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
+- About 347 g of PLA (284 g cream, 50 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons and egg yolk; marker

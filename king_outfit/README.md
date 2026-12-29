@@ -11,11 +11,13 @@ The robe is two halves that go around the body and close with magnets, so nothin
 > [!WARNING]
 > **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
 >
-> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
+> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished robe. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
 >
 > **Give it room.** The robe turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+>
+> **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
 <img src="reachy-mini-skin-king-back.png" alt="Reachy Mini in a crimson royal robe with ermine trim, from the back" width="250">
 

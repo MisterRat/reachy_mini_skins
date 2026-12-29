@@ -4,22 +4,26 @@
 
 A black dress with a white apron, puff sleeves and a frilled headpiece with bows.
 
-The dress is two halves that go around the body and close with magnets, so nothing is glued to the robot. The headpiece snaps onto the magnets of Pollen's NFC module.
+The dress is two halves that go around the body and close with magnets, so nothing is glued to the robot. The headpiece, a small gathered cap, holds with two magnets to Pollen's NFC module. Its magnets are hidden in a small block that is glued up inside the headpiece.
 
 <br clear="left">
 
 > [!WARNING]
 > **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
 >
-> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
+> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished dress and headpiece. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
+>
+> **Give it room.** The dress turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+>
+> **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
 <img src="reachy-mini-skin-maid-back.png" alt="Reachy Mini in a black and white maid outfit, from the back" width="250">
 
 ### What you need
 
-- About 295 g of PLA (176 g black, 120 g white), plus supports. PETG works too.
+- About 308 g of PLA (176 g black, 132 g white), plus supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 1 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the headpiece needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -31,9 +35,9 @@ The dress is two halves that go around the body and close with magnets, so nothi
   - `plate_1.3mf`: Dress front (black and white)
   - `plate_2.3mf`: Dress back (black and white)
   - `plate_3.3mf`: Black bows
-  - `plate_4.3mf`: White parts and magnet plugs
+  - `plate_4.3mf`: White parts, hat base and magnet plugs
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These are exact CAD solids with true flat, round and curved faces, so they are good to edit.
+- `step`: every part for a CAD program, to change the design. These are exact CAD solids with true flat, round and curved faces, so they are good to edit. The headpiece and hat base are the exceptions: they were converted from sculpted shapes.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -50,13 +54,14 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `sleeve_back_right.stl` | 1 | white | 3 walls, 15% infill, 0.2 mm layers |
 | `sleeve_back_left.stl` | 1 | white | 3 walls, 15% infill, 0.2 mm layers |
 | `sash_bow.stl` | 1 | white | 3 walls, 20% infill, 0.16 mm layers |
-| `headpiece.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `headpiece.stl` | 1 | white | 3 walls, 15% infill, 0.16 mm layers |
+| `hat_base.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
 | `chest_bow.stl` | 1 | black | 3 walls, 20% infill, 0.16 mm layers |
 | `head_bow.stl` | 1 | black | 3 walls, 20% infill, 0.16 mm layers |
 | `small_bow_x4.stl` | 4 | black | 3 walls, 100% infill, 0.12 mm layers |
 | `magnet_plug_x10.stl` | 10 | white | 3 walls, 100% infill, 0.2 mm layers |
 
-The sleeves, bib, back collar and headpiece need supports.
+The sleeves, bib and back collar need supports.
 
 The two dress halves print in one piece with black and white together. For two colors, use the 3MF plates, or load the four files of a half from `stl/by_color` as one object. `dress_front.stl` and `dress_back.stl` are the same halves in one color, to paint.
 
@@ -74,7 +79,8 @@ The two dress halves print in one piece with black and white together. For two c
     Bib: flat bottom edge down, with supports.  
     Back collar: upside down, neck edge on the bed, with supports.  
     Sleeves: flat seam side down.  
-    Headpiece: flat base down.  
+    Headpiece: flat underside down, with no supports. The hollow inside slopes at about 45 degrees.  
+    Hat base: standing on its flat back, with a 5 mm brim and no supports. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     All bows: flat back, with the holes, down.  
     If the slicer puts supports inside the magnet slots, block them there, or pull them out after printing.
@@ -86,8 +92,8 @@ The two dress halves print in one piece with black and white together. For two c
     Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the hardest slots on the real parts. Then clear any sagging strands from the slot mouths and notches.  
     Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
     Without glue, slide a magnet into the slot inside each cuff, and hold the flat sides together, cuffs matching. If they push apart, turn one magnet over. Do the same with the two blocks, with the peg in its hole.  
-    Then take the magnets out, and push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click, and is meant to stay. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of the sleeves, skirts, hems and headpiece, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
-    If anything jams, make the magnet slots (10.6 mm wide) a little wider in the STEP files of the sleeves, skirts, hems and headpiece before you print the rest. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    Then take the magnets out, and push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click, and is meant to stay. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of the sleeves, skirts, hems and hat base, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
+    If anything jams, make the magnet slots (10.6 mm wide) a little wider in the STEP files of the sleeves, skirts, hems and hat base before you print the rest. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
 
 4. **Glue and drop the test pieces**
 
@@ -182,18 +188,21 @@ The two dress halves print in one piece with black and white together. For two c
     Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     Wipe off any glue that squeezes out, and keep the halves apart until it's dry.
 
-14. **Glue the bows to the headpiece**
+14. **Seal the headpiece's magnets**
 
-    The larger bow goes on the big and small pins at the front.  
-    The two small bows go on the wedge-shaped pegs at the ends, tails down.
-
-15. **Seal the headpiece's magnets**
-
-    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back edge, with no plug and no glue.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no plug and no glue. The hat base is the small block that hides inside the headpiece. Leave the headpiece itself off for now.  
+    The hat base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished headpiece would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
+
+15. **Put the headpiece together**
+
+    Do this only once both headpiece magnets pull and their glue is dry, since the headpiece closes over them.  
+    Turn the headpiece over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the frill.  
+    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The headpiece covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    The larger bow goes in the flat seat at the front, on the big and small pins. The two small bows go on the wedge-shaped pegs at the ends, tails down.  
+    Let it dry fully.
 
 16. **Dress Reachy, front half first**
 
@@ -205,7 +214,8 @@ The two dress halves print in one piece with black and white together. For two c
 17. **Set the headpiece on**
 
     Lower it onto the middle of the head until the magnets catch.  
-    If it pushes away, turn it round, with the big bow at the front.
+    If it pushes away, turn it round, with the big bow at the front.  
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open. The middle two are just under the front frill, which curves up to leave a gap of about 4 mm.
 
 18. **Check that Reachy moves freely**
 
@@ -218,7 +228,7 @@ The two dress halves print in one piece with black and white together. For two c
 
 19. **Check it before each use**
 
-    Press and tug the plastic around all ten magnets, and their plugs. There are two in each sleeve, two on each side of the hem and two in the headpiece.  
+    Press and tug the plastic around all ten magnets, and the plugs you can see. There are two in each sleeve and two on each side of the hem. The headpiece's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.  
     Lift Reachy from underneath, by its foot and lower body, never by the outfit.  

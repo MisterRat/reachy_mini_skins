@@ -4,24 +4,26 @@
 
 A pink bodice with puff sleeves and bows, a three-layer tutu, fairy wings and a silver tiara with pink gems.
 
-The bodice is two halves that go around the body and close with magnets, so nothing is glued to the robot. The wings click into the back without glue and pull off again. The tiara snaps onto the magnets of Pollen's NFC module.
+The bodice is two halves that go around the body and close with magnets, so nothing is glued to the robot. The wings click into the back without glue and pull off again. The tiara sits round a small satin cushion, which holds with two magnets to Pollen's NFC module. Its magnets are hidden in a small block that is glued up inside the cushion.
 
 <br clear="left">
 
 > [!WARNING]
 > **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
 >
-> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
+> **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished bodice and tiara. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
 >
 > **It is wide.** The tutu is 272 mm across and turns with the body. Keep about 20 cm around Reachy's middle clear, and keep Reachy away from the table's edge. Antennas that hang almost straight down can touch the wings.
+>
+> **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
 <img src="reachy-mini-skin-fairy-back.png" alt="Reachy Mini as a pink and white fairy ballerina, from the back" width="250">
 
 ### What you need
 
-- About 438 g of PLA (283 g pale pink, 140 g white, 16 g silver), no supports. PETG works too.
+- About 453 g of PLA (306 g pale pink, 140 g white, 8 g silver), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the tiara needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -30,10 +32,10 @@ The bodice is two halves that go around the body and close with magnets, so noth
 ### Files
 
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
-  - `plate_1.3mf`: Middle tutu, front right, and 4 magnet plugs (pink)
+  - `plate_1.3mf`: Middle tutu, front right, satin cushion, hat base and 4 gems (pink)
   - `plate_2.3mf`: Middle tutu, back left, and 4 magnet plugs (pink)
-  - `plate_3.3mf`: Middle tutu, front left, 2 magnet plugs and 3 gems (pink)
-  - `plate_4.3mf`: Middle tutu, back right, and 4 gems (pink)
+  - `plate_3.3mf`: Middle tutu, front left, and 4 magnet plugs (pink)
+  - `plate_4.3mf`: Middle tutu, back right, 2 magnet plugs and 3 gems (pink)
   - `plate_5.3mf`: Bodice front and back (pink). They fit on one plate, but you can also print them one at a time
   - `plate_6.3mf`: Top tutu, front right, and a bow (white)
   - `plate_7.3mf`: Top tutu, front left, and a bow (white)
@@ -46,7 +48,7 @@ The bodice is two halves that go around the body and close with magnets, so noth
   - `plate_14.3mf`: Both wing pairs (white)
   - `plate_15.3mf`: Tiara (silver)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The tiara is the exception: it is made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -73,6 +75,8 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `gem_x7.stl` | 7 | pink | 3 walls, 100% infill, 0.16 mm layers |
 | `magnet_plug_x10.stl` | 10 | pink | 3 walls, 100% infill, 0.2 mm layers |
 | `tiara.stl` | 1 | silver | 3 walls, 100% infill, 0.16 mm layers |
+| `satin_cushion.stl` | 1 | pink | 3 walls, 10% infill, 0.16 mm layers |
+| `hat_base.stl` | 1 | pink | 3 walls, 20% infill, 0.2 mm layers |
 
 Nothing needs supports.
 
@@ -89,12 +93,12 @@ Nothing needs supports.
     Don't push a plug in yet: once it clicks, it isn't meant to come out.  
     `test_wing_foot` should click down into `test_wing_socket`, and pull out again with a light tug, well before you could lift Reachy by it. Turned round, it won't go in. Do it ten times: if it cracks, falls out or takes real force to pull, don't print the wings yet.  
     The pins on `test_bow_pegs` should drop into the two small holes in `test_front`.  
-    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both bodice halves and the tiara. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both bodice halves and the hat base. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
 
 2. **Seal the test blocks, and drop them**
 
     Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both bodice halves and the tiara, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
+    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both bodice halves and the hat base, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
     For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
     Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
     If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
@@ -102,12 +106,12 @@ Nothing needs supports.
 3. **Set up the plates, one color each**
 
     No plate needs two colors.  
-    In your slicer's preview, check the skin over every magnet slot in the bodice halves and tiara: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
-    Pink: the bodice front on one plate and the bodice back on another. The middle tutu layer, gems and magnet plugs go on more pink plates.  
+    In your slicer's preview, check the skin over every magnet slot in the bodice halves and the hat base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
+    Pink: the bodice front on one plate and the bodice back on another. The middle tutu layer, gems, satin cushion, hat base and magnet plugs go on more pink plates.  
     White: the lower and top tutu layers, the two wings and the two bows.  
     Silver: the tiara.  
     The bodice halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed.  
-    Brims: 4 mm on the bodice halves, which are tall and thin, and 3 mm on the gems. The rest need none.  
+    Brims: 4 mm on the bodice halves, which are tall and thin, 3 mm on the gems and the tiara, and 5 mm on the hat base. The rest need none.  
     Mark each tutu piece as it comes off the bed: lower, middle or top, and front or back.
 
 4. **Put the right side on the bed**
@@ -115,7 +119,9 @@ Nothing needs supports.
     No part needs supports, so turn them off.  
     Bodice halves: hem down.  
     Tutu pieces: flat, with the grooved side of the top layer facing up.  
-    Wings and bows: flat side down. Tiara: base down.  
+    Wings and bows: flat side down. Tiara: band down.  
+    Satin cushion: flat underside down, the way it's worn. The hollow inside slopes at about 45 degrees.  
+    Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
     Gems: face down, with the square peg up.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     Let the wings cool before you lift them off, since they're thin.
@@ -126,7 +132,7 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs and holes. Sand any sharp point on the tutu's edge, the wings and the tiara.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one under each sleeve, on both halves, and two in the back of the tiara. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one under each sleeve, on both halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**
 
@@ -173,18 +179,22 @@ Nothing needs supports.
     The bows are the same, so either goes in either place.  
     Keep glue out of the wing sockets above the rear bow.
 
-8. **Glue the gems on the tiara**
+8. **Seal the tiara's magnets**
 
-    The other five gems go in the square holes along the front of the crest. All seven gems are the same.  
-    Put a tiny dab of glue on the square peg, and push it in with tweezers until the gem sits flat.
-
-9. **Seal the tiara's magnets**
-
-    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the tiara, with no glue.  
-    Hold one side over the head, then the other. If a side pushes away, tip that magnet out and turn it over.  
-    Once both sides pull, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no glue. The hat base is the small block that hides inside the satin cushion. Leave the cushion and the tiara off for now.  
+    The hat base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished tiara would push off the head.  
+    Once both sides pull with TOP up, seal them. Put on eye protection. Coat both wide faces and the edges of a plug with glue, and work quickly. Push the plug in, narrow end first, until it clicks and stops, with its end level with the flat step or edge around it. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
     For a tiara that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
+
+9. **Put the tiara together**
+
+    Do this only once both tiara magnets pull and their glue is dry, since the cushion closes over them.  
+    Turn the satin cushion over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the cushion's.  
+    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The cushion covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Then slide the tiara's band up round the cushion from below, crest to the cushion's rounded front. The cushion is squarer and fuller at the back, so the band doesn't go on the other way round. It stops under the gathers, about level with the underside. Use a thin line of glue round the cushion's straight edge.  
+    The other five gems go in the square holes along the front of the crest. All seven gems are the same. Put a tiny dab of glue on the square peg, and push it in with tweezers until the gem sits flat.  
+    Let it dry fully.
 
 10. **Dress Reachy, front half first**
 
@@ -203,7 +213,7 @@ Nothing needs supports.
 12. **Set the tiara on**
 
     Lower it onto the middle of the head, gems to the front, until the magnets catch.  
-    Keep the four small microphone holes in front of it clear.
+    Keep the four small microphone holes in front of it clear. The outer two are out in the open. The middle two are just under the tiara's band, which curves up to leave a gap of about 4 mm.
 
 13. **Check that Reachy moves freely**
 
@@ -218,7 +228,7 @@ Nothing needs supports.
 
 14. **Check the magnets before each use**
 
-    Press and tug the plastic around all ten magnets, and every plug. There are two at each side of the hem, two under each sleeve and two in the tiara. No plug should stick out or move.  
+    Press and tug the plastic around all ten magnets, and every plug you can see. There are two at each side of the hem and two under each sleeve. The tiara's two are closed inside the cushion and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. No plug should stick out or move.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  
     This is a display item, not a toy for young children: the gems, bows and other small parts are choking hazards, and the thin wings can snap into sharp pieces.  
