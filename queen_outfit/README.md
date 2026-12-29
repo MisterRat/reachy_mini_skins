@@ -1,8 +1,8 @@
 ## 👑 Queen outfit
 
-<img src="reachy-mini-skin-queen.png" alt="Reachy Mini in a purple royal gown" width="250" align="left">
+<img src="reachy-mini-skin-queen.png" alt="Reachy Mini in a purple royal gown, holding a white rose" width="250" align="left">
 
-A royal purple gown with gold scrollwork and lacing, a pearl necklace, a lace collar and a train with ermine trim.
+A royal purple gown with gold scrollwork and lacing, a pearl necklace, a lace collar and a train with ermine trim. Her lace-cuffed white gloves hold a white rose on a gold stem.
 
 The gown is two halves that go around the body and close with magnets, so nothing is glued to the robot. It has no crown of its own. It is meant to go with the crown from Pollen's Accessory Pack, which is not included here. How well the two fit together has not been checked.
 
@@ -15,7 +15,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
 >
-> **Give it room.** The skirt and train turn with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+> **Give it room.** The gown, gloves and rose turn with the body, so keep about 15 cm around Reachy's middle clear, and keep it back from the table's edge. Antennas that hang far down can touch the back, a glove or the rose, so avoid that in your own programs.
 >
 > **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
@@ -23,7 +23,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 305 g of PLA (274 g purple, 20 g white, 11 g gold), no supports. PETG works too.
+- About 333 g of PLA (280 g purple, 40 g white, 14 g gold), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers; marker
@@ -34,8 +34,8 @@ The gown is two halves that go around the body and close with magnets, so nothin
   - `plate_1.3mf`: Gown back (purple)
   - `plate_2.3mf`: Gown front (purple)
   - `plate_3.3mf`: Magnet plugs (purple)
-  - `plate_4.3mf`: Panel, necklace, collar and ermine trim (white)
-  - `plate_5.3mf`: Scrollwork, lacing and sleeve bands (gold)
+  - `plate_4.3mf`: Panel, necklace, collar, ermine trim, gloves and rose (white)
+  - `plate_5.3mf`: Scrollwork, lacing, sleeve bands and rose stem (gold)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The lace collar is the exception: it is made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
@@ -51,9 +51,13 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `pearl_necklace.stl` | 1 | white | 3 walls, 100% infill, 0.16 mm layers |
 | `lace_collar.stl` | 1 | white | 3 walls, 100% infill, 0.16 mm layers |
 | `ermine_trim.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `empty_glove.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
+| `rose_glove.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
+| `rose_bloom.stl` | 1 | white | 3 walls, 100% infill, 0.12 mm layers |
 | `gold_scrollwork.stl` | 1 | gold | 3 walls, 100% infill, 0.16 mm layers |
 | `gold_lacing.stl` | 1 | gold | 3 walls, 100% infill, 0.16 mm layers |
 | `sleeve_band_x4.stl` | 4 | gold | 3 walls, 100% infill, 0.16 mm layers |
+| `rose_stem.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 
 Nothing needs supports.
 
@@ -84,10 +88,10 @@ Nothing needs supports.
     No plate needs two colors.  
     In your slicer's preview, check the skin over every magnet slot in the gown halves: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
     Purple: the gown front on one plate and the gown back on another, with the eight magnet plugs beside either.  
-    White: the under-skirt panel, pearl necklace, lace collar and ermine trim.  
-    Gold: the scrollwork, the lacing and four sleeve bands.  
+    White: the under-skirt panel, pearl necklace, lace collar, ermine trim, two gloves with lace cuffs and the rose.  
+    Gold: the scrollwork, the lacing, four sleeve bands and the rose stem.  
     The gown halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed.  
-    Brims: 3 mm on the gown halves, since a wider one won't fit the bed, 4 mm on the tall, thin ermine trim, and 3 mm on the sleeve bands. The rest need none.
+    Brims: 3 mm on the gown halves, since a wider one won't fit the bed, 4 mm on the tall, thin ermine trim, and 3 mm on the sleeve bands, gloves, rose and rose stem. The rest need none.
 
 4. **Put the right side on the bed**
 
@@ -96,6 +100,7 @@ Nothing needs supports.
     Under-skirt panel, scrollwork, lacing, necklace and collar: flat back down, with the pattern up.  
     Ermine trim: standing on its wide lower edge, like an arch. Print it slowly, since it's thin and tall.  
     Sleeve bands: on either long edge.  
+    Both gloves: standing on the flat wrist end with two holes. Rose: on its flat base, petals up. Rose stem: on its flat back, leaves down.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     Let the ermine, collar and scrollwork cool before you lift them off, since they're thin.
 
@@ -153,34 +158,47 @@ Nothing needs supports.
     Bring each one in from the corner, with its pegs into the two holes, until it sits flush in the waist of the sleeve.  
     Keep glue off the flat faces where the halves meet, and let both halves dry fully before they go near each other.
 
-8. **Dress Reachy, front half first**
+8. **Put the rose in its glove**
+
+    Push the stem down through the closed glove, from the thumb's side, until the small ring under the leaves is just above the glove. The stem is flat on one side, so it goes in only one way round.  
+    Then glue the white rose onto the slanted peg at the top. That peg is flat on one side too.  
+    Let the glue dry.
+
+9. **Glue on both gloves**
+
+    Do this only once the front half's magnets are sealed and its gold sleeve bands are on.  
+    The glove with the rose goes on the right sleeve as you look at the gown, and the resting glove on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
+    Lay the gown on its back, and push each glove straight on from the front. Hold it until the glue grips.  
+    Let all the glue dry fully before the halves go near each other.
+
+10. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
     Hold the front half against the body by the sleeves, clear of the dark foot.  
     Then bring in the back half, with the two pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
-    Never lift Reachy by the gown, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
+    Never lift Reachy by the gown, gloves or rose, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
-9. **Add a crown, if you have one**
+11. **Add a crown, if you have one**
 
     The outfit has no crown of its own. The one in Pollen's Accessory Pack goes on the head's magnets, as its own guide shows, and nothing on this gown touches the top of the head.  
     This design doesn't include that crown, so its size hasn't been checked. Move the head and antennas by hand through their range with Reachy off, and take the crown off if it touches the collar or an antenna.
 
-10. **Check that Reachy moves freely**
+12. **Check that Reachy moves freely**
 
     The skirt and its train turn with the body, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
-    Keep Reachy well back from the table's edge, and don't lean or press on the skirt: dressed, it could tip over.  
+    Keep Reachy well back from the table's edge, and don't lean or press on the skirt, the gloves or the rose: dressed, it could tip over.  
     Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up.  
     Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it can touch the front neckline.  
-    Move the antennas too. They clear the collar and gown until they hang far down behind, where they can touch the collar, the back or the train, sooner if the head is tipped back. Avoid that in your own programs.  
+    Move the antennas too. They clear the collar and gown until they hang far down behind, where they can touch the collar, the back or the train, sooner if the head is tipped back, and a sleeve, a glove or the rose if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, switch it off and take the gown off.  
-    On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off.  
+    On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     To undress it, pull the halves apart at the sleeves.
 
-11. **Check the magnets before each use**
+13. **Check the magnets before each use**
 
     Press and tug the plastic around all eight magnets, and the four plugs you can see at the hem. The other four are behind the gold bands, so tug those too. Nothing should stick out or move.  
     If anything is cracked, loose or missing, stop using the outfit and find the magnet.  
     Lift Reachy from underneath, by the foot and lower body, never by the outfit.  
-    This is a display item, not a toy for young children: the pearls, gold trim and other small parts are choking hazards, and thin pieces can snap into sharp ones.  
+    This is a display item, not a toy for young children: the pearls, rose, gold trim and other small parts are choking hazards, and thin pieces can snap into sharp ones.  
     If a child or pet may have swallowed a magnet, get emergency medical help at once. Don't wait for symptoms.

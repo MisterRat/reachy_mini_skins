@@ -1,8 +1,8 @@
 ## 🏴‍☠️ Pirate coat
 
-<img src="reachy-mini-skin-pirate.png" alt="Reachy Mini in a navy pirate captain's coat" width="250" align="left">
+<img src="reachy-mini-skin-pirate.png" alt="Reachy Mini in a navy pirate captain's coat, holding a treasure map marked with a red X" width="250" align="left">
 
-A weathered navy captain's coat with gold braid, a ruffled shirt front, and a belt with a spyglass, a rolled map and a pouch of coins.
+A weathered navy captain's coat with gold braid, a ruffled shirt front, and a belt with a spyglass and a pouch of coins. One gloved hand holds up a treasure map, and X marks the spot.
 
 The coat is two halves that go around the body and close with magnets, so nothing is glued to the robot. It is meant to go with the pirate hat from Pollen's Accessory Pack, which is not included here. How well the two fit together has not been checked.
 
@@ -15,7 +15,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
 >
-> **Give it room.** The coat turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+> **Give it room.** The coat, gloves and map turn with the body, so keep about 15 cm around Reachy's middle clear, and keep it back from the table's edge. Antennas that hang far down can touch the back, a glove or the map, so avoid that in your own programs.
 >
 > **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
@@ -23,7 +23,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 313 g of PLA (257 g navy, 16 g gold, 28 g brown, 14 g cream), no supports. PETG works too.
+- About 347 g of PLA (262 g navy, 16 g gold, 48 g brown, 22 g cream, under 1 g red), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons; marker
@@ -32,13 +32,13 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 - `3mf`: ready-made plates for a 220 mm x 220 mm bed, with walls, infill and layer height set
   - `plate_1.3mf`: Coat front (navy)
-  - `plate_2.3mf`: Coat back (navy)
-  - `plate_3.3mf`: Magnet plugs (navy)
-  - `plate_4.3mf`: Belt, loop and pouch (brown)
-  - `plate_5.3mf`: Shirt front and map (cream)
-  - `plate_6.3mf`: Braids, buttons, buckle, epaulettes, spyglass and coins (gold)
+  - `plate_2.3mf`: Coat back and magnet plugs (navy)
+  - `plate_3.3mf`: Belt, loop, pouch, gloves and map drawing (brown)
+  - `plate_4.3mf`: Treasure map and shirt front (cream)
+  - `plate_5.3mf`: Braids, buttons, buckle, epaulettes, spyglass and coins (gold)
+  - `plate_6.3mf`: Red X (red)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The coat front is an exception: it is made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -62,8 +62,12 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `belt_back.stl` | 1 | brown | 3 walls, 40% infill, 0.16 mm layers |
 | `spyglass_loop.stl` | 1 | brown | 3 walls, 100% infill, 0.12 mm layers |
 | `pouch.stl` | 1 | brown | 3 walls, 40% infill, 0.16 mm layers |
+| `empty_glove.stl` | 1 | brown | 3 walls, 20% infill, 0.2 mm layers |
+| `map_glove.stl` | 1 | brown | 3 walls, 20% infill, 0.2 mm layers |
+| `map_drawing.stl` | 1 | brown | 3 walls, 100% infill, 0.12 mm layers |
 | `shirt_front.stl` | 1 | cream | 3 walls, 40% infill, 0.16 mm layers |
-| `rolled_map.stl` | 1 | cream | 3 walls, 100% infill, 0.12 mm layers |
+| `treasure_map.stl` | 1 | cream | 3 walls, 100% infill, 0.12 mm layers |
+| `red_x.stl` | 1 | red | 3 walls, 100% infill, 0.12 mm layers |
 
 Nothing needs supports.
 
@@ -92,7 +96,7 @@ Nothing needs supports.
 
     No plate needs two colors.  
     Navy: the coat front on one plate, and the coat back on another. The magnet plugs fit beside either, or on their own.  
-    Gold, brown and cream: a plate for each, with all the parts of that color.  
+    Gold, brown and cream: a plate for each, with all the parts of that color. The tiny red X goes on its own.  
     The coat halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed, with a brim of 3 mm at most.
 
 4. **Put the right side on the bed**
@@ -100,7 +104,8 @@ Nothing needs supports.
     No part needs supports, so turn them off.  
     Coat halves: hem down. Belt halves: lower edge down.  
     Shirt front: narrow end down, with a 5 mm brim, since it's tall and thin.  
-    Braids: standing on their long edge. Spyglass: on its large end. Rolled map: on end. Spyglass loop: on its lower edge. Give all of these a 5 mm brim.  
+    Braids: standing on their long edge. Spyglass: on its large end. Spyglass loop: on its lower edge. Give all of these a 5 mm brim.  
+    Both gloves: standing on the flat wrist end with two holes, with a brim. Treasure map: on its flat back, groove up. Map drawing: flat, with no brim; let it cool before you peel it off, because it is thin. Red X: face down, peg up.  
     Pouch: flat base down, with a brim. Coins: flat side down.  
     Epaulettes, buttons and buckle: outside face down, pegs up, with a brim on the buttons.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.
@@ -163,56 +168,67 @@ Nothing needs supports.
     Put glue on the spyglass's two pegs and the loop's two. Press both in together, large end down.  
     Each has one flat and one round peg, so if one won't go in, don't force it.
 
-10. **Glue on the rolled map**
-
-    It goes on the other side of the buckle, with its cord toward the top.  
-    Its flat and round pegs fit only one way. Glue the pegs, and press it straight in.
-
-11. **Fill the pouch, then glue it on**
+10. **Fill the pouch, then glue it on**
 
     Glue the coins onto the two pegs at the pouch's mouth first. One is thicker, so they fit one way.  
     Then glue the pouch's flat and round back pegs, and push them through the belt and into the coat until its strap sits flat on the belt.
 
-12. **Glue on the coat buttons**
+11. **Glue on the coat buttons**
 
-    All 13 buttons are the same. Eleven go on now: three on each lapel, one on the pocket flap and two on each cuff.  
+    All 13 buttons are the same. Eleven go on now: three on each lapel, one on the pocket flap and two across the top of each cuff.  
     Put a tiny dab of glue on the square peg, and push it in with tweezers until the button sits flat.  
     Keep two for the epaulettes.
 
-13. **Glue the epaulettes to the front**
+12. **Glue the epaulettes to the front**
 
     Do this after the magnets are sealed, and with the back half put away.  
     Each has three unlike pins, and fits only its own shoulder.  
     Put glue on the pins and on the front half's shoulder only. The epaulette reaches out over the back half's shoulder, with a clear gap of about 1.5 mm, so nothing there is glued.
 
-14. **Add the epaulette buttons**
+13. **Add the epaulette buttons**
 
     One goes in the square hole in each epaulette.  
     Let all the glue dry fully before you dress Reachy.  
     Lock spare magnets away.
 
-15. **Dress Reachy, front half first**
+14. **Put the treasure map in its glove**
+
+    Lay the map on its back. Put tiny dots of glue in the groove, and press in the brown drawing, which only fits one way round.  
+    Then glue in the red X: its flat peg goes in the slot at the end of the dashed trail.  
+    Then push the map's rolled edge down through the closed glove, from the thumb's side, until the paper sits just above the glove. The roll is flat on one side, so it goes in only one way round.  
+    Let the glue dry.
+
+15. **Glue on both gloves**
+
+    Do this only once the front half's magnets are sealed.  
+    The glove with the map goes on the right sleeve as you look at the coat, and the resting glove on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
+    Lay the coat on its back, and push each glove straight on from the front. Hold it until the glue grips.  
+    Let all the glue dry fully before the halves go near each other.
+
+16. **Dress Reachy, front half first**
 
     Switch Reachy off and stand it on a table, with its power cable lying flat, away from the coat.  
-    Hold the front half against the body, clear of the dark foot.  
+    Hold the front half against the body by the sleeves, clear of the dark foot.  
     Then bring in the back half, sliding under the epaulettes, with the two pegs in their holes. The magnets should pull it shut.  
-    Never lift Reachy by the coat, its sleeves or anything on the belt, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
+    Never lift Reachy by the coat, its sleeves, the gloves, the map or anything on the belt, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
-16. **Check that Reachy moves freely**
+17. **Check that Reachy moves freely**
 
+    The coat turns with the body, and the map reaches out to one side, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle.  
+    Keep Reachy well back from the table's edge, and don't lean or press on the gloves or the map: dressed, it could tip over.  
     Put on the pirate hat from Pollen's Accessory Pack if you have it, which snaps onto that kit's own head magnets.  
     Check that you can reach Reachy's power switch with the coat on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it.  
-    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. Move the antennas too.  
+    Turn the body, then tilt and lower the head slowly. With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. Move the antennas too. When they hang far down they can touch the epaulettes, and the map if the head is turned far to that side. Avoid that in your own programs.  
     If anything rubs or catches, switch it off, take the coat off and sand that spot.  
-    On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the coat off.  
+    On its first long run, feel the body every few minutes. If it gets hot, switch it off and take the coat off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     To undress it, pull the halves apart at the sleeves.
 
-17. **Check the magnets before each use**
+18. **Check the magnets before each use**
 
     Press and tug the plastic around all eight magnets, and every plug that you can reach. There are two at each side of the hem and two in each shoulder. No plug should stick out or move.  
     Check that the epaulettes are tight, since they cover four plugs.  
     If anything is cracked, loose or missing, stop using the coat and find the magnet.  
-    Lift Reachy from underneath, by the foot and lower body, never by the coat or sleeves.  
-    This is a display item, not a toy for young children: the buttons, coins and other small parts are choking hazards.  
+    Lift Reachy from underneath, by the foot and lower body, never by the coat, sleeves, gloves or map.  
+    This is a display item, not a toy for young children: the buttons, coins, red X and other small parts are choking hazards.  
     If a child or pet may have swallowed a magnet, get emergency medical help at once. Don't wait for symptoms.

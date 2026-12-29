@@ -1,8 +1,8 @@
 ## 🧙 Wizard outfit
 
-<img src="reachy-mini-skin-wizard.png" alt="Reachy Mini in a midnight-blue wizard robe with a white beard and a pointed hat" width="250" align="left">
+<img src="reachy-mini-skin-wizard.png" alt="Reachy Mini in a midnight-blue wizard robe with a white beard, a pointed hat and a crystal ball in one hand" width="250" align="left">
 
-A midnight-blue robe with gold trim, stars and moons, a long white beard, and a rope belt that carries a spellbook and a potion bottle. A small, crooked pointed hat goes with it.
+A midnight-blue robe with gold trim, stars and moons, a long white beard, and a rope belt that carries a spellbook and a potion bottle. One gloved hand holds up a green crystal ball on a gold cushion. A small, crooked pointed hat goes with it.
 
 The robe is two halves that go around the body and close with magnets, so nothing is glued to the robot. The back half prints in one color, with a raised moon and stars. The beard, belt and gold are separate pieces with pegs, so every plate is one color. The hat holds with two magnets to Pollen's NFC module. Its magnets are hidden in a small block that is glued up inside the hat.
 
@@ -15,7 +15,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
 >
 > **Not a toy.** This is a display item with small parts that can choke a young child. Always lift Reachy from underneath, never by the outfit.
 >
-> **Give it room.** The robe turns with the body. Keep about 15 cm around Reachy's middle clear, and keep Reachy away from the table's edge.
+> **Give it room.** The robe, gloves and crystal ball turn with the body, so keep about 15 cm around Reachy's middle clear, and keep it back from the table's edge. Antennas that hang far down can touch the back, a glove or the ball, so avoid that in your own programs.
 >
 > **Keep it away from heat.** This plastic softens in heat and can burn. Keep it well away from candles, flames and heaters, and out of hot cars and strong sun.
 
@@ -23,7 +23,7 @@ The robe is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 345 g of PLA (298 g midnight blue, 16 g gold, 12 g white, 15 g brown, 8 g green), no supports. PETG works too.
+- About 376 g of PLA (301 g midnight blue, 20 g gold, 31 g white, 15 g brown, 11 g green), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -35,12 +35,12 @@ The robe is two halves that go around the body and close with magnets, so nothin
   - `plate_1.3mf`: Robe front (midnight blue)
   - `plate_2.3mf`: Robe back (midnight blue)
   - `plate_3.3mf`: Pointed hat, hat base and magnet plugs (midnight blue)
-  - `plate_4.3mf`: Beard (white)
+  - `plate_4.3mf`: Beard and gloves (white)
   - `plate_5.3mf`: Rope belt, spellbook and cork (brown)
-  - `plate_6.3mf`: Trim strips, sleeve rings, knot and tassels, hat band, stars and moons (gold)
-  - `plate_7.3mf`: Potion bottle (green)
+  - `plate_6.3mf`: Trim strips, sleeve rings, knot and tassels, hat band, cushion, stars and moons (gold)
+  - `plate_7.3mf`: Potion bottle and crystal ball (green)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The potion bottle and the two lower trims are the exceptions: they are made of many small flat faces.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The robe front and crystal ball are exceptions: they are made of many small flat faces. The potion bottle and the two lower trims are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -60,13 +60,17 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `trim_lower_left.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `knot_and_tassels.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `hat_band.stl` | 1 | gold | 3 walls, 40% infill, 0.16 mm layers |
+| `gold_cushion.stl` | 1 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `star_x5.stl` | 5 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `moon_x3.stl` | 3 | gold | 3 walls, 100% infill, 0.12 mm layers |
 | `beard.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
+| `empty_glove.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
+| `open_glove.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
 | `rope_belt.stl` | 1 | brown | 3 walls, 40% infill, 0.16 mm layers |
 | `spellbook.stl` | 1 | brown | 3 walls, 40% infill, 0.16 mm layers |
 | `cork.stl` | 1 | brown | 3 walls, 100% infill, 0.12 mm layers |
 | `potion_bottle.stl` | 1 | green | 3 walls, 40% infill, 0.16 mm layers |
+| `crystal_ball.stl` | 1 | green | 3 walls, 15% infill, 0.12 mm layers |
 
 Nothing needs supports.
 
@@ -99,8 +103,8 @@ Nothing needs supports.
     No plate needs two colors.  
     In your slicer's preview, check the skin over every magnet slot in the robe halves and the hat base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
     Blue: the robe front and the robe back on a plate each. The wizard hat, hat base and ten magnet plugs share another.  
-    Gold: two sleeve rings, four trim strips, the knot and tassels, the hat band, five stars and three moons.  
-    White: the beard. Brown: the rope belt, spellbook and cork. Green: the potion bottle.  
+    Gold: two sleeve rings, four trim strips, the knot and tassels, the hat band, five stars, three moons and the cushion.  
+    White: the beard and two gloves. Brown: the rope belt, spellbook and cork. Green: the potion bottle and the crystal ball. Print the ball in a solid color, never a clear or see-through one: a clear ball in the sun can start a fire.  
     The robe halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 4. **Put the right side on the bed**
@@ -110,7 +114,8 @@ Nothing needs supports.
     Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
     Wizard hat: brim down, the way it's worn. The brim and the hollow inside slope at about 45 degrees. Hat band: on its flat lower edge.  
     Beard: upside down, on its flat top. Rope belt, spellbook, potion bottle, and knot and tassels: standing on their lower edges.  
-    Gold trim strips: on a long edge. Sleeve rings, stars and moons: outside face down, pegs up. Cork: wide end down.  
+    Gold trim strips: on a long edge. Sleeve rings: on the front edge, the one with the row of dots nearest to it. Stars and moons: outside face down, pegs up. Cork: wide end down.  
+    Both gloves: standing on the flat wrist end with two holes. Cushion: on its foot, pegs up. Crystal ball: on its flat bottom.  
     Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     Give the beard, belt, trim, hat base and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off.
 
@@ -148,8 +153,8 @@ Nothing needs supports.
 5. **Glue on the gold trim and rings**
 
     The two upper strips go beside the neckline, and the two lower ones run from the belt to the hem. Each has one flat and one round peg, set so that it fits only its own place.  
-    The sleeve rings go on the mouths of the two sleeves, one on each side. Bring each ring in from below and in front, square to the mouth.  
-    Put a dab of glue on each peg and a thin line along the back, then press the piece straight on.
+    The sleeve rings slide over the ends of the two sleeves, one on each side, with the row of dots toward the open end. Bring each ring in from below and in front, square to the sleeve's end. Its notch fits over the small key on top of the sleeve, so it goes on only one way.  
+    Put a dab of glue on each peg and a thin line along the back of each strip, and a thin line round each sleeve's end, then press the piece straight on.
 
 6. **Glue on the beard and rope belt**
 
@@ -171,7 +176,20 @@ Nothing needs supports.
     Then look inside the front half. The peg holes go right through, so wipe off or sand down any glue that came out there.  
     Let all the glue dry fully before the halves go near each other.
 
-9. **Seal the hat's magnets**
+9. **Put the crystal ball in its glove**
+
+    The ball sits on the cushion's one flat and one round peg. The cushion's foot has one corner cut away, so it fits the open palm only one way round.  
+    Glue the cushion into the palm first, then the ball onto the cushion. Let the glue dry.  
+    The ball is a solid color on purpose. Never swap it for a clear glass or plastic one: a clear ball in the sun can start a fire.
+
+10. **Glue on both gloves**
+
+    Do this only once the front half's magnets are sealed and both sleeve rings are on.  
+    The glove with the crystal ball goes on the left sleeve as you look at the robe, and the resting glove on the right. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
+    Lay the robe on its back, and push each glove straight on from the front. Hold it until the glue grips.  
+    Let all the glue dry fully before the halves go near each other.
+
+11. **Seal the hat's magnets**
 
     Reachy's head needs its magnet holder fitted first, as [Pollen's guide](https://github.com/pollen-robotics/reachy_mini/blob/main/docs/source/accessories/nfc_hats.md) shows. With Reachy switched off, slide a magnet into each slot in the back of the hat base, with no glue. Leave the hat itself off for now.  
     The hat base has TOP and an arrow with FRONT on it. Turn TOP up and the arrow toward Reachy's face, and hold it like that over the middle of the head. Both sides must pull at the same time. If a side pushes away, tip that magnet out and turn it over. Don't test it upside down: the magnets would still pull, but the finished hat would push off the head.  
@@ -179,7 +197,7 @@ Nothing needs supports.
     For a hat that Reachy recognizes, also glue a 25 mm NFC tag in the round pocket underneath.  
     Lock spare magnets away.
 
-10. **Put the wizard hat together**
+12. **Put the wizard hat together**
 
     Do this only once both hat magnets pull and their glue is dry, since the hat closes over them.  
     Turn the hat over and try the base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the brim.  
@@ -188,14 +206,14 @@ Nothing needs supports.
     Last, glue the star and the moon into their hollows.  
     Use small dabs of glue, and let it dry fully.
 
-11. **Dress Reachy, front half first**
+13. **Dress Reachy, front half first**
 
     Let all the glue dry fully. Switch Reachy off and stand it on a table, with its power cable lying flat.  
     Hold the front half against the body by the sleeves, clear of the dark foot.  
     Then bring in the back half, with the front's four pegs in their holes. The magnets should pull it shut. Keep your fingers out of the seam.  
-    Never lift Reachy by the robe, sleeves or hat, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
+    Never lift Reachy by the robe, sleeves, gloves, crystal ball or hat, which can come off and drop it. Lift from underneath, by the foot and lower body. Don't glue anything to Reachy.
 
-12. **Set the wizard hat on**
+14. **Set the wizard hat on**
 
     Lower it onto the middle of the head, buckle to the front and antennas behind it, until the magnets catch. It should sit level.  
     Keep the four small microphone holes in front of it clear. The outer two are out in the open, and the front of the brim turns up over the middle two, with a gap of about 4.5 mm.  
@@ -203,21 +221,21 @@ Nothing needs supports.
     To take it off, hold the head still with one hand and lift the hat by the sides of its crown, just above the gold band, with the other, not by the edge of the brim or the thin point.  
     The magnets only hold it in place: don't carry or turn Reachy by the hat.
 
-13. **Check that Reachy moves freely**
+15. **Check that Reachy moves freely**
 
     The robe turns with the body, so clear cups, cables and anything else from the table within about 15 cm of Reachy's middle. The hem hangs about 3 cm above the table. Lay the power cable flat and leave it some slack.  
-    Keep Reachy well back from the table's edge, and don't lean or press on the sleeves or the hem: dressed, it could tip over.  
+    Keep Reachy well back from the table's edge, and don't lean or press on the sleeves, the gloves, the crystal ball or the hem: dressed, it could tip over.  
     With Reachy off, move the head and antennas by hand through their range first, and see that the hat and the antennas clear everything.  
     Check that you can reach Reachy's power switch with the outfit on. If you can't, don't run it dressed.  
     Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up, since the head drops then.  
     Turn the body, then tilt and lower the head slowly.  
     With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. The beard should stay about 8 mm clear.  
-    The antennas should clear the hat all the way round. When they hang far down they can touch the back, sooner if the head is tipped back. Avoid that in your own programs.  
+    The antennas should clear the hat all the way round. When they hang far down they can touch the back, sooner if the head is tipped back, and a sleeve, a glove or the crystal ball if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, or the hat slips, switch it off and take that piece off.  
     On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     To undress it, lift the hat off, then pull the halves apart at the sleeves.
 
-14. **Check the magnets before each use**
+16. **Check the magnets before each use**
 
     Press and tug the plastic around all ten magnets, and the plugs you can see: the four at the hem. The hat's two are closed inside it and can't be seen, so check that its flat underside is whole and that the block inside doesn't move. The other four are up inside the sleeves, so take the robe off and look in from the open side of each half. Nothing should stick out or move.  
     Check all ten the same way after any fall, including the four inside.  

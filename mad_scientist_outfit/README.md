@@ -25,7 +25,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 400 g of PLA (322 g white, 38 g orange, 15 g bright green, 14 g charcoal, 7 g purple, 7 g pale blue), no supports. PETG works too.
+- About 398 g of PLA (325 g white, 33 g orange, 15 g bright green, 14 g charcoal, 7 g purple, 7 g pale blue), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hair needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -43,7 +43,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
   - `plate_7.3mf`: Scorched cuff, goggles, buttons and slim pen (charcoal)
   - `plate_8.3mf`: Flask top (pale blue)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The flask glove and scorched cuff are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -53,10 +53,11 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `coat_front.stl` | 1 | white | 3 walls, 15% infill, 0.2 mm layers |
 | `coat_back.stl` | 1 | white | 3 walls, 15% infill, 0.2 mm layers |
 | `hat_base.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
+| `hat_base.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
 | `wild_hair.stl` | 1 | white | 2 walls, 8% infill, 0.2 mm layers |
 | `magnet_plug_x10.stl` | 10 | white | 3 walls, 100% infill, 0.2 mm layers |
 | `flask_glove.stl` | 1 | orange | 3 walls, 20% infill, 0.2 mm layers |
-| `rubber_glove.stl` | 1 | orange | 3 walls, 20% infill, 0.2 mm layers |
+| `empty_glove.stl` | 1 | orange | 3 walls, 20% infill, 0.2 mm layers |
 | `bow_tie.stl` | 1 | orange | 3 walls, 40% infill, 0.16 mm layers |
 | `test_tube_short.stl` | 1 | orange | 3 walls, 40% infill, 0.16 mm layers |
 | `goo.stl` | 1 | bright green | 3 walls, 20% infill, 0.2 mm layers |
@@ -114,7 +115,7 @@ Nothing needs supports.
     No part needs supports, so turn them off.  
     Coat halves: hem down.  
     Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots. Wild hair: flat underside down, the way it's worn. The hollow inside slopes at about 45 degrees.  
-    Rubber glove and scorched cuff: standing on the flat end with two holes. Flask glove: flat underside down, fingers up.  
+    Rubber glove and scorched cuff: standing on the flat end with the holes. Flask glove: flat underside down, fingers up.  
     Bubbling goo, flask top and froth: flat side with the hole down.  
     Shirt front: upside down, on its flat top. Bow tie and goggles: flat back with two holes down. Test tubes: on their flat backs.  
     Pens, buttons and lenses: face down, pegs up.  
@@ -175,7 +176,7 @@ Nothing needs supports.
 
     This is the sleeve on the left as you look at the coat.  
     First glue the dark, tattered cuff on the sleeve's two pegs, straight in from the front, tatters outward.  
-    Then push the open rubber glove into the cuff, onto the cuff's own two pegs. It can't sit flat without the cuff, so do them in this order.
+    Then push the rubber glove into the cuff, onto the cuff's own two pegs, thumb on top. It can't sit flat without the cuff, so do them in this order.
 
 9. **Put the flask together**
 
