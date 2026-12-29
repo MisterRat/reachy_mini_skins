@@ -23,7 +23,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 409 g of PLA (313 g white, 44 g silver gray, 43 g blue, 10 g orange), no supports. PETG works too.
+- About 414 g of PLA (316 g white, 44 g silver gray, 46 g blue, 10 g orange), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -39,7 +39,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
   - `plate_5.3mf`: Neck ring, chest panel, backpack, buckle, wrench and dish (silver gray)
   - `plate_6.3mf`: Hoses, dials, comet patch, ringed planet, torch and aerial (orange)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The front neck ring and the aerial are the exceptions: they are made of many small flat faces.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The suit front, front neck ring, left glove and right glove are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -180,7 +180,7 @@ Nothing needs supports.
 8. **Glue on the gloves and boots**
 
     Do this only once the front half's magnets are sealed.  
-    Each glove has one upright and one round hole that fit only the pegs on its own sleeve. Push it straight on from the front, toward the back of the suit, since that's the way the pegs point.  
+    Each glove has one upright and one round hole that fit only the pegs on its own sleeve. Push it straight on from the front, toward the back of the suit, since that's the way the pegs point. The thumbs are on top, with the palms toward the body.  
     The two boots go in the hollows at the hem, toes forward. Left and right differ, and each fits only its own side.  
     Then look inside the front half. Some of the peg holes go right through, so wipe off or sand down any glue that came out there.
 
@@ -232,7 +232,7 @@ Nothing needs supports.
     Then switch Reachy on, and stay beside it. Watch the first time it goes to sleep and wakes up, since the head drops then.  
     Turn the body, then tilt and lower the head slowly.  
     With the head lowered and turned about 40 degrees, it comes within about 1 mm of the front neckline. Asleep, or tipped back and leaned over, it comes within about 2 mm of the neckline or the neck ring.  
-    The antennas should clear the cap all the way round. When they hang almost straight down they can touch the backpack, the neck ring or the back, sooner if the head is tipped back. Avoid that in your own programs.  
+    The antennas should clear the cap all the way round. When they hang almost straight down they can touch the backpack, the neck ring or the back, sooner if the head is tipped back, and a glove if the head is turned far round. Avoid that in your own programs.  
     If anything rubs or catches, or the cap slips, switch it off and take that piece off.  
     On its first long run, feel the body and the head every few minutes. If either gets hot, switch it off and take the outfit off. Take it off to charge Reachy or to leave it running unattended, too. This plastic softens in heat and can burn, so keep the outfit well away from candles, flames and heaters, and out of hot cars and strong sun.  
     To undress it, lift the cap off, then pull the halves apart at the sleeves.

@@ -23,7 +23,7 @@ The outfit is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 401 g of PLA (266 g denim blue, 58 g suede tan, 52 g saddle brown, 14 g straw, 11 g red, 3 g gold), no supports. PETG works too.
+- About 402 g of PLA (269 g denim blue, 55 g suede tan, 52 g saddle brown, 14 g straw, 11 g red, 3 g gold), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -40,7 +40,7 @@ The outfit is two halves that go around the body and close with magnets, so noth
   - `plate_6.3mf`: Vest sides and gloves (suede tan)
   - `plate_7.3mf`: Lasso and pearl snaps (straw)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The outfit front and back are the exceptions: they are made of many small flat faces, so they are harder to edit.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The coat front, coat back, resting glove and closed glove are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -51,7 +51,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `outfit_back.stl` | 1 | denim blue | 3 walls, 15% infill, 0.2 mm layers |
 | `left_vest_side.stl` | 1 | suede tan | 3 walls, 40% infill, 0.16 mm layers |
 | `right_vest_side.stl` | 1 | suede tan | 3 walls, 40% infill, 0.16 mm layers |
-| `open_glove.stl` | 1 | suede tan | 3 walls, 20% infill, 0.2 mm layers |
+| `empty_glove.stl` | 1 | suede tan | 3 walls, 20% infill, 0.2 mm layers |
 | `closed_glove.stl` | 1 | suede tan | 3 walls, 20% infill, 0.2 mm layers |
 | `cowboy_hat.stl` | 1 | saddle brown | 2 walls, 8% infill, 0.2 mm layers |
 | `hat_base.stl` | 1 | saddle brown | 3 walls, 20% infill, 0.2 mm layers |
@@ -97,7 +97,7 @@ Nothing needs supports.
     In your slicer's preview, check the skin over every magnet slot in the outfit halves and the hat base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
     Denim blue: the outfit front and the outfit back, on a plate each.  
     Saddle brown: the cowboy hat, hat base, belt, two boot toes and ten magnet plugs.  
-    Suede tan: two vest sides, the open work glove and the closed work glove.  
+    Suede tan: two vest sides, the resting work glove and the closed work glove.  
     Straw: the coiled lasso and two pearl snaps. Red: the bandana and hat band. Gold: the oval buckle.  
     The outfit halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
@@ -170,7 +170,7 @@ Nothing needs supports.
 9. **Glue on both gloves**
 
     Do this only once the front half's magnets are sealed.  
-    The glove with the lasso goes on the right sleeve as you look at the outfit, and the open glove on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
+    The glove with the lasso goes on the right sleeve as you look at the outfit, and the resting glove, thumb on top, on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
     Lay the front half on its back, and push each glove straight on from the front. Hold it until the glue grips.  
     Let all the glue dry fully before the halves go near each other.
 

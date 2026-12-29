@@ -25,7 +25,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 389 g of PLA (338 g tweed brown, 26 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
+- About 389 g of PLA (341 g tweed brown, 24 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -42,7 +42,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
   - `plate_6.3mf`: Magnifying glass, pencil and clue tag (brass or gold)
   - `plate_7.3mf`: Lens (pale blue, not clear)
 - `stl`: every part on its own, the right way up for printing
-- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The two coat halves and the scarf are the exception: they are made of many small flat faces, so they are harder to edit.
+- `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.6 mm, so print from the STL or 3MF files unless you changed something. The coat front, coat back, resting glove and scarf are the exceptions: they are made of many small flat faces.
 - `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
@@ -57,7 +57,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `back_peak.stl` | 1 | tweed brown | 3 walls, 40% infill, 0.16 mm layers |
 | `magnet_plug_x10.stl` | 10 | tweed brown | 3 walls, 100% infill, 0.2 mm layers |
 | `closed_glove.stl` | 1 | dark brown | 3 walls, 20% infill, 0.2 mm layers |
-| `open_glove.stl` | 1 | dark brown | 3 walls, 20% infill, 0.2 mm layers |
+| `empty_glove.stl` | 1 | dark brown | 3 walls, 20% infill, 0.2 mm layers |
 | `notebook.stl` | 1 | dark brown | 3 walls, 40% infill, 0.16 mm layers |
 | `button_x4.stl` | 4 | dark brown | 3 walls, 40% infill, 0.16 mm layers |
 | `scarf.stl` | 1 | dark green | 3 walls, 40% infill, 0.16 mm layers |
@@ -98,7 +98,7 @@ Nothing needs supports.
     No plate needs two colors, and the whole back half is tweed brown.  
     In your slicer's preview, check the skin over every magnet slot in the coat halves and the cap base: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
     Tweed brown: the coat front and the coat back on a plate each. The checked cap, cap base, front and back peaks and ten magnet plugs share another.  
-    Dark brown: the closed glove, open glove, notebook and four big buttons.  
+    Dark brown: the closed glove, resting glove, notebook and four big buttons.  
     Brass or gold: the magnifying glass, pencil and clue tag.  
     Dark green: the scarf and bow. Pale blue: the solid lens.  
     Print the lens in a solid color, never in clear filament, and don't swap in a real glass lens: a clear lens in the sun can start a fire.  
@@ -170,7 +170,7 @@ Nothing needs supports.
 8. **Glue on both gloves**
 
     Do this only once the front half's magnets are sealed.  
-    The glove with the magnifying glass goes on the right sleeve as you look at the coat, and the open glove on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
+    The glove with the magnifying glass goes on the right sleeve as you look at the coat, and the resting glove, thumb on top, on the left. Each has one upright and one round hole that fit only the pegs on its own sleeve.  
     Lay the coat on its back, and push each glove straight on from the front. Hold it until the glue grips.  
     Let all the glue dry fully before the halves go near each other.
 
