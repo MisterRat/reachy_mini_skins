@@ -23,6 +23,7 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="detective_outfit/reachy-mini-skin-detective.png" width="140"> | **[Detective outfit](detective_outfit)** | tweed brown, dark brown, green, brass, pale blue | about 389 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/detective_outfit.zip) |
 | <img src="butler_outfit/reachy-mini-skin-butler.png" width="140"> | **[Victorian butler outfit](butler_outfit)** | black, white, gray, silver gray, gold | about 392 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/butler_outfit.zip) |
 | <img src="cowboy_outfit/reachy-mini-skin-cowboy.png" width="140"> | **[Cowboy outfit](cowboy_outfit)** | denim blue, tan, brown, straw, red, gold | about 401 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/cowboy_outfit.zip) |
+| <img src="rat_kigurumi/reachy-mini-skin-rat.png" width="140"> | **[Rat kigurumi](rat_kigurumi)** | gray, pink, light gray, yellow, black | about 437 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/rat_kigurumi.zip) |
 | | **[Base files](base_files)** | | to design your own | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/base_files.zip) |
 
 **To download one skin, click its ZIP link above.** It is always the newest version. All of them are also on the [Downloads page](https://github.com/MisterRat/reachy_mini_skins/releases/tag/downloads).
