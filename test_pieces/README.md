@@ -4,7 +4,7 @@
 
 **Print this once, before your first skin.** It shows whether your printer makes the magnet slots and plugs at the right size. They are the same on every skin, so one test covers them all.
 
-This test has been printed once so far. The magnets and plugs fit, but the plugs did not click in, so their hooks are being adjusted. Wait for that before you print the real plugs.
+This test has been printed. The magnets fit, and a plug with these hooks, 0.75 mm and blunt, clicked into place and stayed put. Earlier plugs with smaller, pointed hooks did not click, so don't use them: they have the same file names, but they are 10.2 mm long, and the new ones are 10.8 mm.
 
 | File | Print | Settings |
 |---|---|---|
@@ -29,7 +29,7 @@ The block has the two kinds of slot that the skins have: one opens down, onto th
 
 3. **Click in the plugs**
 
-    Push a plug into each slot, narrow end first, with firm thumb pressure and no glue, until it clicks. It should sit level, or stand out by no more than about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
+    Push a plug into each slot, narrow end first, with firm thumb pressure and no glue, until it clicks. It should sit level, or stand out by no more than about 0.3 mm. If it stands out by more than that, it hasn't clicked.  
     A plug that has clicked isn't meant to come out again, so the two magnets stay in the block.
 
 4. **Drop it**
@@ -42,6 +42,6 @@ If both slots pass, you're done, and you can skip this for every other skin. Do 
 ### If something doesn't fit
 
 - **A magnet jams, or a plug won't go in:** clear any strands and try again. If it still won't go, make the slots a little wider in the STEP files, now 10.6 mm and never more than 10.7 mm. Wider slots would let the plugs slip out.
-- **A plug goes in but never clicks:** make its hooks stick out a little more in the STEP file, now 0.55 mm and up to 0.65 mm.
+- **A plug goes in but never clicks:** make its hooks stick out a little more in the STEP file, now 0.75 mm and up to 0.8 mm.
 - Change the test pieces first (`test_block.step` and `test_plug.step`), and print them again. Once they pass, make the same change to the slots of every part that holds magnets, or to the magnet plug.
 - **The skin over a magnet cracks:** don't seal any real part. Check the walls and the temperature in your slicer, and test again.

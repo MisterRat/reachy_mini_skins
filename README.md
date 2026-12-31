@@ -33,10 +33,10 @@ Every skin folder has print plates (3MF), single parts (STL), CAD files to chang
 
 ## ⚠️ Before you print
 
-- **None of the skins has been test printed yet.** Only the magnet test has been printed so far: the magnets and plugs fit, but the plugs did not click in, so their hooks are being adjusted. The pictures are computer renderings. Do the small [magnet test](test_pieces) once before your first skin, and have someone who knows 3D printing look the design over before you use it.
-- **Download again if your files are older than 29 December 2026**, and don't mix old and new parts. Since the first versions:
+- **None of the skins has been test printed yet.** Only the magnet test has been printed so far: the magnets fit, and a new plug clicked into place and stayed put. The pictures are computer renderings. Do the small [magnet test](test_pieces) once before your first skin, and have someone who knows 3D printing look the design over before you use it.
+- **Download again if your files are older than 31 December 2026**, and don't mix old and new parts. Since the first versions:
   - The maid, biker, pirate, fairy and queen halves got a new hem. The older ones could catch under the body and pick Reachy up with the outfit.
-  - Every skin got new magnet plugs, and most got small ribs under the sleeve edges, which would have started printing in mid-air.
+  - Every skin got new magnet plugs, last changed on 31 December. The older ones didn't click in when tested, so don't use them. New plugs are 10.8 mm long, old ones 10.2 mm. Only the plugs changed that day, so other parts downloaded on 30 December or later are still good. Most got small ribs under the sleeve edges, which would have started printing in mid-air.
   - Every hat was redesigned. Its two magnets now sit in a small block, marked TOP and FRONT, that is glued up inside the hat. The older hats nearly covered Reachy's two middle microphones.
   - Every skin except the maid, ballerina and dinosaur got new arms, and on some the pegs for the hands moved, so old hands don't fit new halves.
 - **They use strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. Follow the steps that seal them in, and check them before each use.
