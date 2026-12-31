@@ -24,19 +24,21 @@ These are fan-made. For Pollen Robotics' official skins, see [reachy-mini-skins]
 | <img src="butler_outfit/reachy-mini-skin-butler.png" width="140"> | **[Victorian butler outfit](butler_outfit)** | black, white, gray, silver gray, gold | about 375 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/butler_outfit.zip) |
 | <img src="cowboy_outfit/reachy-mini-skin-cowboy.png" width="140"> | **[Cowboy outfit](cowboy_outfit)** | denim blue, tan, brown, gray, straw, red, gold | about 393 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/cowboy_outfit.zip) |
 | <img src="rat_kigurumi/reachy-mini-skin-rat.png" width="140"> | **[Rat kigurumi](rat_kigurumi)** | gray, pink, light gray, yellow, black | about 427 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/rat_kigurumi.zip) |
+| <img src="test_pieces/test-pieces.png" width="140"> | **[Magnet test](test_pieces)** | any | about 10 g | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/test_pieces.zip) |
 | | **[Base files](base_files)** | | to design your own | [ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/base_files.zip) |
 
 **To download one skin, click its ZIP link above.** It is always the newest version. All of them are also on the [Downloads page](https://github.com/MisterRat/reachy_mini_skins/releases/tag/downloads).
 
-Every skin folder has print plates (3MF), single parts (STL), CAD files to change the design (STEP), small test pieces, and step-by-step instructions. The largest parts are 212 mm wide, so you need a print bed of at least 220 mm x 220 mm.
+Every skin folder has print plates (3MF), single parts (STL), CAD files to change the design (STEP), and step-by-step instructions. The largest parts are 212 mm wide, so you need a print bed of at least 220 mm x 220 mm.
 
 ## ⚠️ Before you print
 
-- **None of these has been test printed yet.** The pictures are computer renderings. Print the test pieces of a skin first, and have someone who knows 3D printing look the design over before you use it.
-- **Download again if your files are older than 28 December 2026**, and don't mix old and new parts. Since the first versions:
+- **None of these has been test printed yet.** The pictures are computer renderings. Do the small [magnet test](test_pieces) once before your first skin, and have someone who knows 3D printing look the design over before you use it.
+- **Download again if your files are older than 29 December 2026**, and don't mix old and new parts. Since the first versions:
   - The maid, biker, pirate, fairy and queen halves got a new hem. The older ones could catch under the body and pick Reachy up with the outfit.
-  - Every skin got new magnet plugs and test pieces, and most got small ribs under the sleeve edges, which would have started printing in mid-air.
+  - Every skin got new magnet plugs, and most got small ribs under the sleeve edges, which would have started printing in mid-air.
   - Every hat was redesigned. Its two magnets now sit in a small block, marked TOP and FRONT, that is glued up inside the hat. The older hats nearly covered Reachy's two middle microphones.
+  - Every skin except the maid, ballerina and dinosaur got new arms, and on some the pegs for the hands moved, so old hands don't fit new halves.
 - **They use strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. Follow the steps that seal them in, and check them before each use.
 - **They are display items, not toys.** Small parts can choke a young child.
 - **Lift Reachy from underneath**, by the foot and lower body, never by an outfit.

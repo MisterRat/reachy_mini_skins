@@ -9,7 +9,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 <br clear="left">
 
 > [!WARNING]
-> **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
+> **Not test printed yet.** Do the [magnet test](../test_pieces) first, and have someone who knows 3D printing look the design over before you use it.
 >
 > **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished gown. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
@@ -24,7 +24,7 @@ The gown is two halves that go around the body and close with magnets, so nothin
 ### What you need
 
 - About 336 g of PLA (282 g purple, 40 g white, 14 g gold), no supports. PETG works too.
-- 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the test pieces
+- 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers; marker
 
@@ -38,7 +38,6 @@ The gown is two halves that go around the body and close with magnets, so nothin
   - `plate_5.3mf`: Scrollwork, lacing, sleeve bands and rose stem (gold)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These were converted from sculpted shapes. They are closed solids that a CAD program can cut, join and drill, and most holes and flat faces are true ones. The sculpted folds and seams are free-form patches with no sizes to change. They match the STL files to within about 0.4 mm, so print from the STL or 3MF files unless you changed something. The gown back, gown front and lace collar are the exceptions: they are made of many small flat faces.
-- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -63,27 +62,15 @@ Nothing needs supports.
 
 ### Before you start
 
-1. **Print the test pieces first**
+1. **Do the magnet test once**
 
-    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
-    From `test_pieces`, print `test_front`, `test_back`, `test_trim` and three copies of `test_plug_x3`. They copy the real slots, pegs and sockets, and aren't part of the outfit. No supports.  
-    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the hardest slots on the real parts. Then clear any sagging strands from the slot mouths and notches.  
-    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
-    Before you print, find the thin skin over each magnet slot in your slicer's preview. It must be solid, about two lines thick, not one.  
-    Without glue, slide a magnet into `test_front` and `test_back` and hold the flat faces together, with the peg in its hole. If they push apart, turn one magnet over.  
-    Don't push a plug in yet: once it clicks, it isn't meant to come out.  
-    `test_trim` should press onto the flat and round pegs on `test_front` and sit flush. Turned round, it won't go on.  
-    If the pegs are too tight, don't force them: lightly sand the pegs. If the magnets jam, make the magnet slots (10.6 mm wide) a little wider in the STEP files of both gown halves. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
+    Already done it for another skin, with the same printer, the same kind of filament and the same settings? Then skip this step.  
+    Otherwise, print the small block and the two plugs from the [test_pieces](../test_pieces) folder ([ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/test_pieces.zip)), and follow the short steps there. The magnet slots and plugs are the same size on every skin, so one test covers them all.  
+    Don't seal a magnet into any real part until both slots have passed.  
+    Print the real magnet plugs with the same settings as the test plugs: no brim, 3 walls and 100% infill.  
+    If you ever change how wide the magnet slots are or how far the plug's hooks stick out, change the test pieces to match and test again first.
 
-2. **Seal the test blocks, and drop them**
-
-    Do this before you seal any real part.  
-    Push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of both gown halves, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
-    For the other block, put on eye protection, then coat both wide faces and the edges of a plug with glue, push until it clicks and stops, and let it dry for a day.  
-    Then drop that block five times onto a hard floor from chest height, about 1.4 m, with children and pets out of the room. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
-    If the plug or the skin moves or cracks, don't seal the outfit. Either way, keep the test blocks locked away: they hold strong magnets.
-
-3. **Set up the plates, one color each**
+2. **Set up the plates, one color each**
 
     No plate needs two colors.  
     In your slicer's preview, check the skin over every magnet slot in the gown halves: solid, about two lines thick, not one. If it's one line, turn on thin walls or make the line narrower.  
@@ -93,7 +80,7 @@ Nothing needs supports.
     The gown halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed.  
     Brims: 3 mm on the gown halves, since a wider one won't fit the bed, 4 mm on the tall, thin ermine trim, and 3 mm on the sleeve bands, gloves, rose and rose stem. The rest need none.
 
-4. **Put the right side on the bed**
+3. **Put the right side on the bed**
 
     No part needs supports, so turn them off.  
     Gown halves: hem down.  
@@ -109,7 +96,7 @@ Nothing needs supports.
 1. **Clean up the printed parts**
 
     Pull off the brims, and clear the pegs and holes. Sand any sharp point on the collar, the scrollwork and the hem.  
-    Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg.  
+    Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg. If a peg is only a little tight, lightly sand it.  
     The eight magnet slots must be empty and smooth inside. Each half has two that open at the hem and two that open at the outer side of the sleeves. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
 2. **Seal the front half's four magnets**

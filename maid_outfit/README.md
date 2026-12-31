@@ -9,7 +9,7 @@ The dress is two halves that go around the body and close with magnets, so nothi
 <br clear="left">
 
 > [!WARNING]
-> **Not test printed yet.** Print the test pieces first, and have someone who knows 3D printing look the design over before you use it.
+> **Not test printed yet.** Do the [magnet test](../test_pieces) first, and have someone who knows 3D printing look the design over before you use it.
 >
 > **Strong magnets.** Swallowing one is very dangerous. Keep loose magnets away from children and pets, and at least 15 cm from pacemakers and other implants. That includes the finished dress and headpiece. If a child or pet may have swallowed one, get emergency medical help at once. Don't wait for symptoms.
 >
@@ -24,7 +24,7 @@ The dress is two halves that go around the body and close with magnets, so nothi
 ### What you need
 
 - About 361 g of PLA (197 g black, 165 g white), plus supports. PETG works too.
-- 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 1 more for the test pieces
+- 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the headpiece needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for supports; fine sandpaper, about 220 grit; marker
@@ -39,7 +39,6 @@ The dress is two halves that go around the body and close with magnets, so nothi
   - `plate_5.3mf`: Back collar and 5 magnet plugs (white)
 - `stl`: every part on its own, the right way up for printing
 - `step`: every part for a CAD program, to change the design. These are exact CAD solids with true flat, round and curved faces, so they are good to edit. The headpiece, hat base, gloves, slim sleeves and feather duster are the exceptions: they were converted from sculpted shapes.
-- `test_pieces`: print and try these first. The ones with `wide` and `strong` in their names are spares, for when a plug won't go in or won't click
 
 In the file names, left and right are as you see them when you look at Reachy's face.
 
@@ -74,13 +73,21 @@ The two dress halves print in one piece with black and white together. For two c
 
 ### Before you start
 
-1. **Set up the print plates**
+1. **Do the magnet test once**
+
+    Already done it for another skin, with the same printer, the same kind of filament and the same settings? Then skip this step.  
+    Otherwise, print the small block and the two plugs from the [test_pieces](../test_pieces) folder ([ZIP](https://github.com/MisterRat/reachy_mini_skins/releases/download/downloads/test_pieces.zip)), and follow the short steps there. The magnet slots and plugs are the same size on every skin, so one test covers them all.  
+    Don't seal a magnet into any real part until both slots have passed.  
+    Print the real magnet plugs with the same settings as the test plugs: no brim, 3 walls and 100% infill.  
+    If you ever change how wide the magnet slots are or how far the plug's hooks stick out, change the test pieces to match and test again first.
+
+2. **Set up the print plates**
 
     Dress halves: hem down, standing up, one half a plate. Each is 211 mm wide, so center it on the 220 mm bed.  
     The filament changes only three times: white, black, white, black.  
     Use a 3 mm brim on the dress halves, since a wider one runs off the bed, and on the apron, bib and back collar.
 
-2. **Put the right side on the bed**
+3. **Put the right side on the bed**
 
     Apron: straight waist edge down.  
     Bib: flat bottom edge down, with supports.  
@@ -93,30 +100,13 @@ The two dress halves print in one piece with black and white together. For two c
     Slim sleeves: standing on the ribbed end, pegs up. Gloves: standing on the flat, frilled cuff, with the bow peg out to the side. Feathers: narrow end down. Duster handle: on its flat side. None of these needs supports; give each a 5 mm brim.  
     If the slicer puts supports inside the magnet slots, block them there, or pull them out after printing.
 
-3. **Print and test one sleeve first**
-
-    Strong magnets: keep them away from children and pets, since swallowing them is very dangerous, and at least 15 cm from pacemakers and other implants. If a child or pet may have swallowed one, get emergency medical help at once.  
-    Print one Puff sleeve front, one Puff sleeve back and three Magnet plugs. From `test_pieces`, also print `test_front` and `test_back`, with no supports: they copy the slots at the hem, and aren't part of the dress.  
-    Print the blocks as the files lie, slot mouth down with a 5 mm brim, since that copies the hardest slots on the real parts. Then clear any sagging strands from the slot mouths and notches.  
-    Print every plug, test and real, in the same filament, with no brim, 3 walls and 100% infill.  
-    Without glue, slide a magnet into the slot inside each cuff, and hold the flat sides together, cuffs matching. If they push apart, turn one magnet over. Do the same with the two blocks, with the peg in its hole.  
-    Then take the magnets out, and push one plug into a block with no glue, to learn the feel: it should go in with firm thumb pressure and click, and is meant to stay. If it won't go in, clear any strands and try again. If it still won't, the slots need to be a little wider, up to 10.7 mm at most. If it goes in but never clicks, the hooks need to stick out a little more, up to 0.65 mm. Either way, stop there and don't seal any real part until new test blocks and plugs at the new size have passed both tests. The files with wide and strong in their names are those sizes. For a match on the real parts, make the magnet slots 10.7 mm wide in the STEP files of the sleeves, skirts, hems and hat base, or make the hooks stick out 0.65 mm (now 0.55 mm) in the magnet plug's STEP file.  
-    If anything jams, make the magnet slots (10.6 mm wide) a little wider in the STEP files of the sleeves, skirts, hems and hat base before you print the rest. Stop at 10.7 mm, because wider slots would let the plugs slip out. If you change any of these sizes, reprint the test pieces and plugs at the new size, and repeat the click and drop tests before you seal any real part.
-
-4. **Glue and drop the test pieces**
-
-    Seal one magnet into the front test sleeve, and one into the block that has no plug yet, both in this way. Put on eye protection. Coat both broad faces and the edges of a plug with glue. Push it in, narrow end first, until it clicks and stops, with its wide end level. Stop pressing once it clicks and stops. If a plug doesn't click, don't use that part. Take the magnet out if it comes freely. Otherwise lock the part away like a loose magnet. A plug that has clicked sits level or stands out by up to about 0.3 mm. If it stands out by 0.8 mm or more, it hasn't clicked.  
-    Let the glue cure for a day. Then drop each of them five times from about 1.4 m onto a hard floor, with children and pets out of the room, and tug at the plug. The plug and the thin skin over the magnet must not move or crack. Passing doesn't mean the whole outfit would survive a fall, so check every magnet after one.  
-    If the plug or the skin moves or cracks, don't seal the outfit. If you then change a size, reprint the test sleeves, blocks and plugs, and repeat both tests. Pick up any loose magnet at once.  
-    Don't use the dropped sleeve on the dress, and keep it and the blocks locked away: they hold strong magnets.
-
 ### Steps to make it
 
 1. **Clean up the printed parts**
 
     Each dress half prints in one piece, black and white together.  
     Pull off all supports, and clear the pins and holes.  
-    Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a pin.  
+    Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a pin. If a pin is only a little tight, lightly sand it.  
     The ten magnet slots must be empty and smooth inside, notches too. Trim any sagging strands at the slot mouths. Clear both slits in every plug.  
     Don't click a plug in to try it, since it's meant not to come out.
 
