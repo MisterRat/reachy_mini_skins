@@ -4,6 +4,8 @@
 
 **Print this once, before your first skin.** It shows whether your printer makes the magnet slots and plugs at the right size. They are the same on every skin, so one test covers them all.
 
+This test has been printed once so far, and it passed. Printers and filaments differ, so still print your own.
+
 | File | Print | Settings |
 |---|---|---|
 | `test_block.stl` | 1 | 3 walls, 15% infill, 5 mm brim, no supports |
