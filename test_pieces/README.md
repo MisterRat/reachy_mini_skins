@@ -4,7 +4,7 @@
 
 **Print this once, before your first skin.** It shows whether your printer makes the magnet slots and plugs at the right size. They are the same on every skin, so one test covers them all.
 
-This test has been printed once so far, and it passed. Printers and filaments differ, so still print your own.
+This test has been printed once so far. The magnets and plugs fit, but the plugs did not click in, so their hooks are being adjusted. Wait for that before you print the real plugs.
 
 | File | Print | Settings |
 |---|---|---|

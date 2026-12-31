@@ -33,7 +33,7 @@ Every skin folder has print plates (3MF), single parts (STL), CAD files to chang
 
 ## ⚠️ Before you print
 
-- **None of the skins has been test printed yet.** Only the magnet test has been printed so far, and it passed. The pictures are computer renderings. Do the small [magnet test](test_pieces) once before your first skin, and have someone who knows 3D printing look the design over before you use it.
+- **None of the skins has been test printed yet.** Only the magnet test has been printed so far: the magnets and plugs fit, but the plugs did not click in, so their hooks are being adjusted. The pictures are computer renderings. Do the small [magnet test](test_pieces) once before your first skin, and have someone who knows 3D printing look the design over before you use it.
 - **Download again if your files are older than 29 December 2026**, and don't mix old and new parts. Since the first versions:
   - The maid, biker, pirate, fairy and queen halves got a new hem. The older ones could catch under the body and pick Reachy up with the outfit.
   - Every skin got new magnet plugs, and most got small ribs under the sleeve edges, which would have started printing in mid-air.
