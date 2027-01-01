@@ -23,11 +23,11 @@ The suit is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 427 g of PLA (332 g gray, 56 g pink, 24 g light gray, 11 g yellow, 4 g black), no supports. PETG works too.
+- About 426 g of PLA (331 g gray, 56 g pink, 24 g light gray, 11 g yellow, 4 g black), plus supports for the cheese paw. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the face and buttons; baking paper; marker
+- Tools: flush cutters or small pliers, for brims and supports; fine sandpaper, about 220 grit; tweezers, for the face and buttons; baking paper; marker
 
 ### Files
 
@@ -54,7 +54,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `hat_base.stl` | 1 | gray | 3 walls, 20% infill, 0.2 mm layers |
 | `magnet_plug_x10.stl` | 10 | gray | 3 walls, 100% infill, 0.2 mm layers |
 | `empty_paw.stl` | 1 | pink | 3 walls, 15% infill, 0.16 mm layers |
-| `cheese_paw.stl` | 1 | pink | 3 walls, 15% infill, 0.16 mm layers |
+| `cheese_paw.stl` | 1 | pink | 3 walls, 15% infill, 0.16 mm layers, supports |
 | `left_foot.stl` | 1 | pink | 3 walls, 15% infill, 0.16 mm layers |
 | `right_foot.stl` | 1 | pink | 3 walls, 15% infill, 0.16 mm layers |
 | `tail.stl` | 1 | pink | 3 walls, 40% infill, 0.16 mm layers |
@@ -70,7 +70,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `right_whiskers.stl` | 1 | black | 4 walls, 100% infill, 0.16 mm layers |
 | `button_x3.stl` | 3 | black | 3 walls, 100% infill, 0.12 mm layers |
 
-Nothing needs supports.
+Only the cheese paw needs supports.
 
 ### Before you start
 
@@ -94,11 +94,11 @@ Nothing needs supports.
 
 3. **Put the right side on the bed**
 
-    No part needs supports, so turn them off.  
+    Only the cheese paw needs supports. Turn them off for everything else, so that none end up in the magnet slots.  
     Suit halves: hem down. The top of the hollow for each foot hangs over a little, so trim any droopy strings there.  
     Rat hat: the way it is worn, flat underside down. The chin and the hollow inside slope at about 45 degrees. Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
     Belly: standing on its flat lower edge. It is tall and thin, so print it slowly.  
-    Free paw: standing on its cuff, fingers up. Cheese paw, cheese and tail: flat underside down. Feet: on their soles.  
+    Free paw: standing on its cuff, fingers up. Cheese paw: standing on its flat wrist, with the two holes on the bed, and supports on. Block supports inside the two small holes, because they're hard to get out. Cheese and tail: flat underside down. Feet: on their soles.  
     Snout: standing on its flat back, tip up. Nose, ears, linings, eyes, teeth and whiskers: flat back down.  
     Buttons: outside face down, pegs up. Magnet plugs: either flat side down, with the two thin slits clear. No supports and no brim, 3 walls and 100% infill, in the same filament as the test plugs.  
     Give the belly, the tail and all small parts except the plugs a 5 mm brim, and let them cool before you lift them off.
@@ -107,7 +107,7 @@ Nothing needs supports.
 
 1. **Clean up the printed parts**
 
-    Pull off the brims, and clear the pegs, sockets, slots and grooves. Sand any rough point on the ears and whiskers.  
+    Pull off the brims, and the supports on the cheese paw. Smooth any marks they leave. Both holes in it must be empty. Clear the pegs, sockets, slots and grooves. Sand any rough point on the ears and whiskers.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg. If a peg is only a little tight, lightly sand it.  
     The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both suit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 

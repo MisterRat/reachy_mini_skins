@@ -85,7 +85,7 @@ Nothing needs supports.
     No plate needs two colors.  
     Navy: the coat front on one plate, and the coat back on another. The magnet plugs fit beside either, or on their own.  
     Gold, brown and cream: a plate for each, with all the parts of that color. The tiny red X goes on its own.  
-    The coat halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed, with a brim of 3 mm at most.
+    The coat halves stand hem down. Each is about 211 mm wide, so center it on the 220 mm bed, with a brim of 3 mm at most.
 
 3. **Put the right side on the bed**
 

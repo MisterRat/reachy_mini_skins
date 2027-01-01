@@ -25,11 +25,11 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 375 g of PLA (313 g black, 33 g white, 16 g gray, 11 g silver gray, 2 g gold), no supports. PETG works too.
+- About 386 g of PLA (313 g black, 44 g white, 16 g gray, 11 g silver gray, 2 g gold), plus supports for the two hands. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons and card; baking paper; marker
+- Tools: flush cutters or small pliers, for brims and supports; fine sandpaper, about 220 grit; tweezers, for the buttons and card; baking paper; marker
 
 ### Files
 
@@ -55,8 +55,8 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `bow_tie.stl` | 1 | black | 3 walls, 40% infill, 0.16 mm layers |
 | `button_x3.stl` | 3 | black | 3 walls, 100% infill, 0.12 mm layers |
 | `magnet_plug_x10.stl` | 10 | black | 3 walls, 100% infill, 0.2 mm layers |
-| `towel_hand.stl` | 1 | white | 2 walls, 8% infill, 0.2 mm layers |
-| `tray_hand.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers |
+| `towel_hand.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers, supports |
+| `tray_hand.stl` | 1 | white | 3 walls, 20% infill, 0.2 mm layers, supports |
 | `shirt.stl` | 1 | white | 3 walls, 40% infill, 0.16 mm layers |
 | `calling_card.stl` | 1 | white | 3 walls, 100% infill, 0.12 mm layers |
 | `waistcoat.stl` | 1 | gray | 3 walls, 40% infill, 0.16 mm layers |
@@ -65,7 +65,7 @@ In the file names, left and right are as you see them when you look at Reachy's 
 | `cloche.stl` | 1 | silver gray | 3 walls, 20% infill, 0.2 mm layers |
 | `watch_and_chain.stl` | 1 | gold | 3 walls, 40% infill, 0.16 mm layers |
 
-Nothing needs supports.
+Only the two hands need supports.
 
 ### Before you start
 
@@ -88,11 +88,11 @@ Nothing needs supports.
 
 3. **Put the right side on the bed**
 
-    No part needs supports, so turn them off.  
+    Only the two gloved hands need supports. Turn them off for everything else, so that none end up in the magnet slots.  
     Coat halves: hem down.  
     Hat base: standing on its flat back. The printer bridges two short gaps, about 14 mm, at the mouths of its magnet slots.  
     Bowler hat: brim down, the way it's worn. The brim and the hollow inside slope at about 45 degrees. Hat band: on its flat lower edge.  
-    Gloved hand with towel: standing on the towel's hem. Tray hand: flat underside down.  
+    Gloved hand with towel, and tray hand: each standing on its flat cuff, with the two holes on the bed, and supports on. Block supports inside the two small holes, because they're hard to get out.  
     Waistcoat: standing on its lower edge, points down. It is tall and thin, so print it slowly.  
     Shirt front: upside down, on its flat top.  
     Bow tie, watch and chain: flat back down, with the two holes on the bed.  
@@ -104,7 +104,7 @@ Nothing needs supports.
 
 1. **Clean up the printed parts**
 
-    Pull off the brims, and clear the pegs, sockets, slots and hollows.  
+    Pull off the brims and the supports, and smooth any marks they leave on the two hands. Both holes in each hand must be empty. Clear the pegs, sockets, slots and hollows.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg. If a peg is only a little tight, lightly sand it.  
     The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both coat halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug.
 
@@ -148,7 +148,7 @@ Nothing needs supports.
 7. **Glue on the hand with the towel**
 
     Do this only once the front half's magnets are sealed.  
-    It goes on the left sleeve as you look at the coat, with the gloved fist toward the middle.  
+    It goes on the left sleeve as you look at the coat, with the gloved fist toward the middle and the longer side of the towel on the outside.  
     Its one upright and one round hole fit only the pegs on this sleeve. Push it straight on from the front, toward the back of the coat, since that's the way the pegs point.  
     Hold it until the glue grips, with the coat lying on its back.
 

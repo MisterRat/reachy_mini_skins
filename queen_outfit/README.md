@@ -77,7 +77,7 @@ Nothing needs supports.
     Purple: the gown front on one plate and the gown back on another, with the eight magnet plugs beside either.  
     White: the under-skirt panel, pearl necklace, lace collar, ermine trim, two gloves with lace cuffs and the rose.  
     Gold: the scrollwork, the lacing, four sleeve bands and the rose stem.  
-    The gown halves stand hem down. Each is about 6 mm wide, so center it on the 220 mm bed.  
+    The gown halves stand hem down. Each is about 211 mm wide, so center it on the 220 mm bed.  
     Brims: 3 mm on the gown halves, since a wider one won't fit the bed, 4 mm on the tall, thin ermine trim, and 3 mm on the sleeve bands, gloves, rose and rose stem. The rest need none.
 
 3. **Put the right side on the bed**

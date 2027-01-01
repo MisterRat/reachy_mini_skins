@@ -97,7 +97,7 @@ Nothing needs supports.
     Black: the seven strips that show through as the ermine's tails, and the belt.  
     White and black take two plates each.  
     Gold: tunic, buckle, medallion, back emblem, scepter and two chains.  
-    The robe halves are about 6 mm wide, and the back hem about as wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The robe halves are about 208 mm wide, and the back hem about as wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 3. **Put the right side on the bed**
 

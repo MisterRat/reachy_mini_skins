@@ -90,7 +90,7 @@ Nothing needs supports.
     Blue: the robe front and the robe back on a plate each. The wizard hat, hat base and ten magnet plugs share another.  
     Gold: two sleeve rings, four trim strips, the knot and tassels, the hat band, five stars, three moons and the cushion.  
     White: the beard and two gloves. Brown: the rope belt, spellbook and cork. Green: the potion bottle and the crystal ball. Print the ball in a solid color, never a clear or see-through one: a clear ball in the sun can start a fire.  
-    The robe halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The robe halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 3. **Put the right side on the bed**
 

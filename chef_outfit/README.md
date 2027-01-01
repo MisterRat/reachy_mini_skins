@@ -25,7 +25,7 @@ The jacket is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 339 g of PLA (273 g cream, 51 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
+- About 344 g of PLA (278 g cream, 51 g red, 11 g dark gray, 3 g brown, 1 g yellow), no supports. PETG works too.
 - 8 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
 - Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the buttons and egg yolk; marker
@@ -81,7 +81,7 @@ Nothing needs supports.
     Cream: the jacket front and the jacket back on a plate each. The gloved hand, egg white and eight magnet plugs share another.  
     Red: neckerchief, striped apron, pocket and oven mitt.  
     Dark gray: six buttons, whisk and frying pan. Brown: the wooden spoon. Yellow: the egg yolk.  
-    The jacket halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The jacket halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 3. **Put the right side on the bed**
 

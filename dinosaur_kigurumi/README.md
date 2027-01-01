@@ -81,7 +81,7 @@ Nothing needs supports.
     Green: the suit front and the suit back on a plate each. The dino hat, hat base, tail and ten magnet plugs share another.  
     Dark green: three spike strips, two pupils and four buttons.  
     Cream: belly, teeth, two eyes and ten claws.  
-    The suit halves are about 6 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
+    The suit halves are about 211 mm wide, so center each on the 220 mm bed, with a brim of 3 mm at most.
 
 3. **Put the right side on the bed**
 
