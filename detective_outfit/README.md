@@ -25,7 +25,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 
 ### What you need
 
-- About 384 g of PLA (333 g tweed brown, 25 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
+- About 383 g of PLA (332 g tweed brown, 25 g dark brown, 12 g dark green, 10 g brass or gold, 4 g pale blue), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -109,7 +109,7 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots, grooves and hollows.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg. If a peg is only a little tight, lightly sand it.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both coat halves, and two in the back of the cap base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug. Clear any droop in the closed glove's slot before you push the handle in. Sand off any thin, sharp sliver along the glove's cuff.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both coat halves, and two in the back of the cap base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug. Clear any droop in the closed glove's slot before you push the handle in.
 
 2. **Seal the front half's four magnets**
 

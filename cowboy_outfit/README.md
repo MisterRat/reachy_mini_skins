@@ -23,7 +23,7 @@ The outfit is two halves that go around the body and close with magnets, so noth
 
 ### What you need
 
-- About 394 g of PLA (256 g denim blue, 57 g suede tan, 52 g saddle brown, 14 g gray, 11 g red, 3 g gold, 1 g straw), no supports. PETG works too.
+- About 393 g of PLA (255 g denim blue, 57 g suede tan, 52 g saddle brown, 14 g gray, 11 g red, 3 g gold, 1 g straw), no supports. PETG works too.
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hat needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
@@ -107,7 +107,7 @@ Nothing needs supports.
 
     Pull off the brims, and clear the pegs, sockets, slots and grooves.  
     Try every piece dry before you glue it. A piece in the wrong place or the wrong way round won't sit flat, so never force one or trim a peg. If a peg is only a little tight, lightly sand it.  
-    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both outfit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug. Clear any droop in the closed glove's slot before you push the handle in. Sand off any thin, sharp sliver along the glove's cuff.
+    The ten magnet slots must be empty and smooth inside: one at each side of the hem and one on the inside behind each shoulder, on both outfit halves, and two in the back of the hat base. Clear the small notch on each side of every slot too, since the plugs hook into them. Trim any sagging strands at the slot mouths. Clear both slits in every plug. Clear any droop in the closed glove's slot before you push the handle in.
 
 2. **Seal the front half's four magnets**
 
