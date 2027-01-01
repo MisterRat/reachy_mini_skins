@@ -27,7 +27,7 @@ The jacket is two halves that go around the body and close with magnets, so noth
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for supports; fine sandpaper, about 220 grit; tweezers, for the snaps and eyelets; marker
+- Tools: flush cutters or small pliers, for supports; fine sandpaper, about 220 grit; tweezers, for the snaps and eyelets; baking paper; marker
 
 ### Files
 
@@ -180,8 +180,10 @@ Only the cap needs supports.
 14. **Glue the cap onto its base**
 
     Do this only once both cap magnets pull and their glue is dry, since the cap closes over them.  
-    Turn the cap over and try the base in the hollow, flat side out. One corner is cut away more than the others, so it goes in only one way round, until the two undersides are level.  
-    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The cap covers the ends of both plugs, so check them before you glue: level, and not moving. Let it dry fully.
+    Turn the cap over and try the base in the hollow, flat side out. One corner is cut away more than the others, so it goes in only one way round, until the two undersides are level. It may go in slightly too deep, and the table puts that right. If the base stands out past the edge, sand its TOP side, never the underside.  
+    Take it out. The cap covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Now glue it on a flat table, because the base, and the tag if you add one later, have to end up level with the cap. Put on eye protection, and lay baking paper on the table. Stand the base on it with TOP up, and run glue round the upper half of its four sides only, never the underside.  
+    Straight away, lower the cap over it, the same way round as before, and press down until the cap sits flat on the paper all the way round. Leave it there until the glue is dry. Then peel off the paper and check that the two undersides are level.
 
 15. **Dress Reachy, front half first**
 

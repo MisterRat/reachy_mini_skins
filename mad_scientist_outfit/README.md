@@ -29,7 +29,7 @@ The coat is two halves that go around the body and close with magnets, so nothin
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the hair needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the pens and buttons; marker
+- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the pens and buttons; baking paper; marker
 
 ### Files
 
@@ -187,8 +187,10 @@ Nothing needs supports.
 12. **Put the wild hair together**
 
     Do this only once both hair magnets pull and their glue is dry, since the hair closes over them.  
-    Turn the wild hair over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the hair's.  
-    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The hair covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Turn the wild hair over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the hair's. It may go in slightly too deep, and the table puts that right. If the base stands out past the edge, sand its TOP side, never the underside.  
+    Take it out. The hair covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Now glue it on a flat table, because the base and the tag in it have to end up level with the hair. Put on eye protection, and lay baking paper on the table. Stand the base on it with TOP up, and run glue round the upper half of its four sides only, never the underside.  
+    Straight away, lower the hair over it, the same way round as before, and press down until the hair sits flat on the paper all the way round. Leave it there until the glue is dry. Then peel off the paper and check that the two undersides are level.  
     Glue the two green lenses into the goggles, square pegs first. Then glue the goggles onto the two pegs on the front of the hair.  
     Use small dabs of glue, and let it dry fully.
 

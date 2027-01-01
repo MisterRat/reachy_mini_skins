@@ -27,7 +27,7 @@ The suit is two halves that go around the body and close with magnets, so nothin
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the cap needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the dials, buttons and emblems; marker
+- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the dials, buttons and emblems; baking paper; marker
 
 ### Files
 
@@ -186,8 +186,10 @@ Nothing needs supports.
 11. **Put the space cap together**
 
     Do this only once both cap magnets pull and their glue is dry, since the cap closes over them.  
-    Turn the cap over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the cap's.  
-    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The cap covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Turn the cap over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the cap's. It may go in slightly too deep, and the table puts that right. If the base stands out past the edge, sand its TOP side, never the underside.  
+    Take it out. The cap covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Now glue it on a flat table, because the base and the tag in it have to end up level with the cap. Put on eye protection, and lay baking paper on the table. Stand the base on it with TOP up, and run glue round the upper half of its four sides only, never the underside.  
+    Straight away, lower the cap over it, the same way round as before, and press down until the cap sits flat on the paper all the way round. Leave it there until the glue is dry. Then peel off the paper and check that the two undersides are level.  
     The blue stripe goes down over the cap into its groove. It has one tab, off to one side, so it goes in only one way round.  
     The dish goes on the tilted foot. Its L-shaped hole lets it on only one way round.  
     The aerial stands in the hole beside it, flat side to the back. Its foot has a missing corner, so it fits only one way.  

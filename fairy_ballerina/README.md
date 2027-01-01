@@ -27,7 +27,7 @@ The bodice is two halves that go around the body and close with magnets, so noth
 - 10 neodymium disc magnets, 10 mm x 3 mm, N35, plus 2 more for the magnet test, the first time
 - Pollen's NFC module, from the [Accessory Pack](https://store.pollen-robotics.com/products/reachy-mini-accessory-pack). Only the tiara needs it.
 - Superglue gel. Wear eye protection, work in fresh air, and keep it off your skin.
-- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the gems; marker
+- Tools: flush cutters or small pliers, for brims; fine sandpaper, about 220 grit; tweezers, for the gems; baking paper; marker
 
 ### Files
 
@@ -199,8 +199,10 @@ Nothing needs supports.
 12. **Put the tiara together**
 
     Do this only once both tiara magnets pull and their glue is dry, since the cushion closes over them.  
-    Turn the satin cushion over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the cushion's.  
-    Take it out, run glue round its four sides, and push it back in. Keep glue off the flat underside. The cushion covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Turn the satin cushion over and try the hat base in the hollow, flat side out. One corner is cut away, so it goes in only one way round, until its underside is about level with the cushion's. It may go in slightly too deep, and the table puts that right. If the base stands out past the edge, sand its TOP side, never the underside.  
+    Take it out. The cushion covers the ends of both plugs, so check them before you glue: level, and not moving.  
+    Now glue it on a flat table, because the base and the tag in it have to end up level with the cushion. Put on eye protection, and lay baking paper on the table. Stand the base on it with TOP up, and run glue round the upper half of its four sides only, never the underside.  
+    Straight away, lower the cushion over it, the same way round as before, and press down until the cushion sits flat on the paper all the way round. Leave it there until the glue is dry. Then peel off the paper and check that the two undersides are level.  
     Then slide the tiara's band up round the cushion from below, crest to the cushion's rounded front. The cushion is squarer and fuller at the back, so the band doesn't go on the other way round. It stops under the gathers, about level with the underside. Use a thin line of glue round the cushion's straight edge.  
     The other five gems go in the square holes along the front of the crest. All eight gems are the same. Put a tiny dab of glue on the square peg, and push it in with tweezers until the gem sits flat.  
     Let it dry fully.
